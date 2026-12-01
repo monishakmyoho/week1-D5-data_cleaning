@@ -1,0 +1,1481 @@
+employee_id,name,department,salary,age,join_date
+EMP1000,Divya Nair ,Sales ,"$42,000",27.0,2021-03-15
+EMP1001,karthik rao,Sales ,"$42,000",33.0,not_a_date
+EMP1002,rahul verma,IT,"$250,000",57.0,not_a_date
+EMP1003,karthik rao, Finance ,"$55,000",36.0,2020-11-20
+EMP1004,karthik rao,Sales ,49000,49.0,2021-03-15
+EMP1005,PRIYA SHARMA,hr,62000,39.0,not_a_date
+EMP1006,rahul verma,Sales ,62000,23.0,2021-03-15
+EMP1007,rahul verma, Finance ,62000,34.0,not_a_date
+EMP1008,rahul verma, Finance ,,36.0,2022-01-15
+EMP1009,karthik rao,hr,"$42,000",41.0,2023-07-01
+EMP1010,Divya Nair ,Sales ,"$55,000",50.0,2022-01-15
+EMP1011,rahul verma, Finance ,49000,50.0,not_a_date
+EMP1012,karthik rao,IT,62000,24.0,2023-07-01
+EMP1013,PRIYA SHARMA,sales,"$250,000",40.0,2023-07-01
+EMP1014,Divya Nair ,sales,"$78,500",24.0,not_a_date
+EMP1015,PRIYA SHARMA,sales,49000,35.0,not_a_date
+EMP1016,Divya Nair ,Sales ,49000,25.0,2021-03-15
+EMP1017,karthik rao,hr,,32.0,not_a_date
+EMP1018, arun kumar , Finance ,"$55,000",52.0,2020-11-20
+EMP1019,Divya Nair ,IT,49000,53.0,not_a_date
+EMP1020,PRIYA SHARMA,IT,62000,48.0,2020-11-20
+EMP1021,karthik rao,Sales ,"$78,500",51.0,not_a_date
+EMP1022,Divya Nair ,sales,"$55,000",23.0,2021-03-15
+EMP1023, arun kumar ,Sales ,62000,30.0,2020-11-20
+EMP1024, arun kumar ,hr,"$250,000",49.0,2022-01-15
+EMP1025,rahul verma,,"$55,000",,2020-11-20
+EMP1026,rahul verma, Finance ,62000,55.0,2021-03-15
+EMP1027,PRIYA SHARMA, Finance ,62000,36.0,2020-11-20
+EMP1028,Divya Nair ,hr,,46.0,not_a_date
+EMP1029,Divya Nair ,hr,"$78,500",57.0,not_a_date
+EMP1030,rahul verma,hr,"$250,000",29.0,2021-03-15
+EMP1031,Divya Nair ,Sales ,,30.0,2023-07-01
+EMP1032,Divya Nair ,hr,"$42,000",58.0,not_a_date
+EMP1033, arun kumar ,IT,62000,53.0,2022-01-15
+EMP1034,rahul verma,sales,"$78,500",38.0,2021-03-15
+EMP1035,karthik rao,hr,"$42,000",56.0,2020-11-20
+EMP1036,rahul verma,sales,"$55,000",58.0,2020-11-20
+EMP1037,karthik rao,Sales ,"$55,000",40.0,2022-01-15
+EMP1038, arun kumar ,,49000,50.0,not_a_date
+EMP1039,PRIYA SHARMA,Sales ,"$78,500",28.0,2021-03-15
+EMP1040,Divya Nair ,IT,49000,49.0,2022-01-15
+EMP1041, arun kumar ,Sales ,"$42,000",30.0,not_a_date
+EMP1042,Divya Nair ,Sales ,"$78,500",49.0,2021-03-15
+EMP1043,PRIYA SHARMA, Finance ,"$250,000",27.0,2020-11-20
+EMP1044,PRIYA SHARMA,hr,62000,50.0,2021-03-15
+EMP1045, arun kumar ,hr,"$250,000",38.0,2023-07-01
+EMP1046,PRIYA SHARMA,IT,,37.0,2021-03-15
+EMP1047,karthik rao,IT,"$78,500",44.0,2023-07-01
+EMP1048,PRIYA SHARMA,hr,"$42,000",52.0,2021-03-15
+EMP1049,Divya Nair , Finance ,62000,24.0,2023-07-01
+EMP1050,Divya Nair ,hr,"$55,000",42.0,2020-11-20
+EMP1051,Divya Nair , Finance ,"$55,000",47.0,not_a_date
+EMP1052,Divya Nair ,IT,"$42,000",57.0,2023-07-01
+EMP1053,karthik rao,sales,49000,58.0,2023-07-01
+EMP1054,rahul verma,IT,"$78,500",43.0,2020-11-20
+EMP1055, arun kumar ,IT,"$78,500",33.0,2023-07-01
+EMP1056,Divya Nair ,Sales ,"$55,000",34.0,2022-01-15
+EMP1057,PRIYA SHARMA,Sales ,,32.0,2020-11-20
+EMP1058,Divya Nair ,Sales ,62000,37.0,2022-01-15
+EMP1059,PRIYA SHARMA,Sales ,"$250,000",29.0,2020-11-20
+EMP1060,PRIYA SHARMA, Finance ,"$250,000",23.0,2023-07-01
+EMP1061,Divya Nair ,hr,"$42,000",51.0,2022-01-15
+EMP1062,karthik rao,sales,"$55,000",51.0,2023-07-01
+EMP1063,PRIYA SHARMA,IT,"$55,000",,2020-11-20
+EMP1064,PRIYA SHARMA, Finance ,"$55,000",31.0,2023-07-01
+EMP1065,Divya Nair ,,"$42,000",32.0,2022-01-15
+EMP1066,PRIYA SHARMA, Finance ,49000,36.0,2022-01-15
+EMP1067,PRIYA SHARMA, Finance ,"$250,000",37.0,2023-07-01
+EMP1068,Divya Nair ,,"$42,000",38.0,2021-03-15
+EMP1069,Divya Nair ,hr,"$78,500",47.0,2020-11-20
+EMP1070, arun kumar ,Sales ,62000,23.0,2020-11-20
+EMP1071,karthik rao,hr,49000,33.0,2023-07-01
+EMP1072,karthik rao,IT,"$78,500",47.0,2021-03-15
+EMP1073,PRIYA SHARMA,IT,"$250,000",44.0,2022-01-15
+EMP1074,karthik rao,IT,"$55,000",39.0,not_a_date
+EMP1075,PRIYA SHARMA,sales,"$250,000",53.0,not_a_date
+EMP1076, arun kumar ,hr,"$42,000",59.0,2023-07-01
+EMP1077,Divya Nair ,hr,62000,24.0,2021-03-15
+EMP1078,Divya Nair , Finance ,"$42,000",59.0,
+EMP1079,Divya Nair , Finance ,49000,24.0,2020-11-20
+EMP1080,karthik rao, Finance ,49000,51.0,2022-01-15
+EMP1081, arun kumar ,IT,62000,22.0,2021-03-15
+EMP1082,karthik rao,hr,"$78,500",51.0,not_a_date
+EMP1083,karthik rao,IT,"$78,500",53.0,2022-01-15
+EMP1084, arun kumar ,sales,49000,49.0,2022-01-15
+EMP1085, arun kumar , Finance ,49000,42.0,2023-07-01
+EMP1086, arun kumar ,IT,"$55,000",34.0,2021-03-15
+EMP1087, arun kumar ,IT,"$78,500",48.0,2023-07-01
+EMP1088,Divya Nair ,sales,62000,57.0,2021-03-15
+EMP1089,rahul verma,Sales ,"$78,500",28.0,2020-11-20
+EMP1090,rahul verma,hr,"$55,000",43.0,2023-07-01
+EMP1091, arun kumar ,Sales ,"$42,000",31.0,2023-07-01
+EMP1092,rahul verma, Finance ,49000,36.0,not_a_date
+EMP1093,rahul verma,IT,49000,36.0,2023-07-01
+EMP1094, arun kumar ,sales,"$55,000",25.0,2021-03-15
+EMP1095,rahul verma,sales,62000,53.0,not_a_date
+EMP1096,karthik rao,hr,49000,44.0,2023-07-01
+EMP1097,PRIYA SHARMA,Sales ,"$250,000",27.0,2023-07-01
+EMP1098,PRIYA SHARMA,hr,49000,45.0,2020-11-20
+EMP1099, arun kumar ,IT,,41.0,
+EMP1100,Divya Nair ,hr,"$55,000",58.0,2022-01-15
+EMP1101, arun kumar ,,"$55,000",41.0,not_a_date
+EMP1102,Divya Nair ,sales,49000,33.0,2022-01-15
+EMP1103,PRIYA SHARMA, Finance ,"$78,500",54.0,not_a_date
+EMP1104, arun kumar , Finance ,"$250,000",49.0,2020-11-20
+EMP1105,karthik rao,IT,62000,29.0,
+EMP1106,rahul verma,Sales ,49000,22.0,2023-07-01
+EMP1107,Divya Nair ,hr,62000,58.0,2023-07-01
+EMP1108,rahul verma,IT,49000,43.0,not_a_date
+EMP1109,rahul verma, Finance ,"$78,500",27.0,2023-07-01
+EMP1110, arun kumar ,hr,"$78,500",42.0,2022-01-15
+EMP1111,rahul verma, Finance ,"$78,500",53.0,2023-07-01
+EMP1112,karthik rao,hr,"$42,000",56.0,2020-11-20
+EMP1113,rahul verma,Sales ,"$78,500",36.0,
+EMP1114, arun kumar ,IT,"$55,000",26.0,
+EMP1115,karthik rao,hr,"$55,000",27.0,2023-07-01
+EMP1116,PRIYA SHARMA,sales,,46.0,2021-03-15
+EMP1117,rahul verma,sales,"$250,000",50.0,not_a_date
+EMP1118, arun kumar ,hr,62000,28.0,2022-01-15
+EMP1119,PRIYA SHARMA,hr,49000,34.0,2021-03-15
+EMP1120,PRIYA SHARMA,hr,49000,59.0,2020-11-20
+EMP1121,Divya Nair ,sales,"$42,000",39.0,not_a_date
+EMP1122,karthik rao,sales,"$55,000",23.0,2022-01-15
+EMP1123,rahul verma,hr,49000,29.0,2023-07-01
+EMP1124, arun kumar , Finance ,"$55,000",32.0,2022-01-15
+EMP1125,Divya Nair , Finance ,"$250,000",54.0,
+EMP1126,karthik rao,Sales ,62000,59.0,not_a_date
+EMP1127,Divya Nair ,IT,"$250,000",48.0,2023-07-01
+EMP1128,karthik rao, Finance ,"$42,000",41.0,2020-11-20
+EMP1129,karthik rao,sales,"$78,500",33.0,2023-07-01
+EMP1130,rahul verma, Finance ,"$78,500",52.0,2020-11-20
+EMP1131,karthik rao,Sales ,"$78,500",48.0,not_a_date
+EMP1132,Divya Nair ,Sales ,"$250,000",,not_a_date
+EMP1133,karthik rao,IT,49000,31.0,2022-01-15
+EMP1134,rahul verma, Finance ,62000,24.0,2020-11-20
+EMP1135,rahul verma,sales,"$78,500",48.0,2020-11-20
+EMP1136,Divya Nair ,sales,"$42,000",56.0,2021-03-15
+EMP1137,PRIYA SHARMA,hr,"$42,000",52.0,2021-03-15
+EMP1138,PRIYA SHARMA,sales,"$78,500",36.0,2021-03-15
+EMP1139,karthik rao,IT,"$78,500",37.0,2023-07-01
+EMP1140, arun kumar ,IT,62000,34.0,2021-03-15
+EMP1141,karthik rao,sales,"$78,500",56.0,2020-11-20
+EMP1142,Divya Nair ,sales,62000,32.0,2023-07-01
+EMP1143,Divya Nair ,hr,"$42,000",42.0,not_a_date
+EMP1144,Divya Nair ,sales,"$78,500",32.0,2022-01-15
+EMP1145,Divya Nair ,hr,"$250,000",51.0,2021-03-15
+EMP1146,Divya Nair ,hr,"$250,000",56.0,not_a_date
+EMP1147,rahul verma,sales,"$42,000",43.0,2020-11-20
+EMP1148,PRIYA SHARMA,Sales ,62000,59.0,2022-01-15
+EMP1149,Divya Nair ,Sales ,,52.0,not_a_date
+EMP1150, arun kumar ,hr,62000,35.0,2022-01-15
+EMP1151, arun kumar ,sales,"$250,000",45.0,2021-03-15
+EMP1152, arun kumar ,Sales ,"$250,000",53.0,2020-11-20
+EMP1153, arun kumar ,sales,62000,57.0,2022-01-15
+EMP1154,rahul verma,sales,49000,53.0,not_a_date
+EMP1155, arun kumar ,sales,"$250,000",36.0,2021-03-15
+EMP1156,Divya Nair , Finance ,"$78,500",56.0,2021-03-15
+EMP1157,karthik rao,sales,"$42,000",24.0,not_a_date
+EMP1158, arun kumar , Finance ,49000,37.0,not_a_date
+EMP1159,rahul verma,hr,62000,26.0,2022-01-15
+EMP1160,rahul verma,Sales ,49000,42.0,2023-07-01
+EMP1161, arun kumar ,Sales ,"$55,000",31.0,2021-03-15
+EMP1162,karthik rao,Sales ,"$55,000",40.0,2022-01-15
+EMP1163, arun kumar ,Sales ,"$250,000",46.0,not_a_date
+EMP1164,rahul verma,Sales ,"$250,000",25.0,2022-01-15
+EMP1165,PRIYA SHARMA,Sales ,"$78,500",,not_a_date
+EMP1166,Divya Nair ,Sales ,"$42,000",40.0,
+EMP1167,rahul verma,hr,49000,23.0,not_a_date
+EMP1168, arun kumar ,,"$55,000",31.0,not_a_date
+EMP1169,Divya Nair ,IT,"$250,000",46.0,not_a_date
+EMP1170, arun kumar , Finance ,"$42,000",41.0,2023-07-01
+EMP1171, arun kumar ,IT,49000,40.0,not_a_date
+EMP1172,PRIYA SHARMA,IT,"$250,000",44.0,2021-03-15
+EMP1173,Divya Nair ,sales,"$250,000",45.0,2021-03-15
+EMP1174,Divya Nair ,sales,"$55,000",32.0,2022-01-15
+EMP1175,PRIYA SHARMA,sales,,55.0,2023-07-01
+EMP1176,rahul verma,Sales ,"$250,000",49.0,2022-01-15
+EMP1177, arun kumar ,hr,62000,26.0,2021-03-15
+EMP1178,karthik rao,Sales ,"$250,000",26.0,2021-03-15
+EMP1179, arun kumar ,hr,"$42,000",42.0,2020-11-20
+EMP1180, arun kumar ,hr,"$250,000",33.0,not_a_date
+EMP1181,rahul verma,IT,"$78,500",25.0,2021-03-15
+EMP1182, arun kumar ,IT,"$78,500",41.0,2022-01-15
+EMP1183,PRIYA SHARMA,hr,"$78,500",59.0,2022-01-15
+EMP1184,PRIYA SHARMA,hr,62000,46.0,not_a_date
+EMP1185,Divya Nair ,Sales ,62000,35.0,not_a_date
+EMP1186,karthik rao,Sales ,"$250,000",32.0,2020-11-20
+EMP1187, arun kumar ,IT,,53.0,2023-07-01
+EMP1188, arun kumar ,sales,62000,32.0,2022-01-15
+EMP1189,rahul verma,hr,"$55,000",39.0,not_a_date
+EMP1190,PRIYA SHARMA,Sales ,"$250,000",48.0,2022-01-15
+EMP1191,karthik rao,IT,"$42,000",39.0,not_a_date
+EMP1192,Divya Nair ,Sales ,49000,44.0,2021-03-15
+EMP1193,PRIYA SHARMA,hr,"$250,000",32.0,2022-01-15
+EMP1194,Divya Nair ,hr,49000,42.0,2021-03-15
+EMP1195,rahul verma, Finance ,"$78,500",26.0,2022-01-15
+EMP1196,rahul verma,sales,49000,44.0,2023-07-01
+EMP1197, arun kumar , Finance ,"$78,500",46.0,2020-11-20
+EMP1198,karthik rao,IT,"$55,000",31.0,2021-03-15
+EMP1199,Divya Nair ,Sales ,49000,43.0,not_a_date
+EMP1200,PRIYA SHARMA,IT,"$250,000",40.0,2023-07-01
+EMP1201,rahul verma,hr,"$78,500",22.0,2022-01-15
+EMP1202, arun kumar , Finance ,"$250,000",28.0,2021-03-15
+EMP1203, arun kumar , Finance ,62000,25.0,2022-01-15
+EMP1204,Divya Nair , Finance ,"$78,500",22.0,2022-01-15
+EMP1205,rahul verma,IT,49000,36.0,2022-01-15
+EMP1206,karthik rao,hr,"$78,500",33.0,2020-11-20
+EMP1207,rahul verma,Sales ,"$250,000",43.0,2020-11-20
+EMP1208,Divya Nair ,Sales ,"$55,000",43.0,not_a_date
+EMP1209,Divya Nair ,IT,"$78,500",38.0,2021-03-15
+EMP1210,rahul verma, Finance ,49000,,2023-07-01
+EMP1211,Divya Nair ,sales,62000,35.0,2023-07-01
+EMP1212,rahul verma,IT,"$42,000",41.0,2023-07-01
+EMP1213,PRIYA SHARMA,IT,"$55,000",54.0,2022-01-15
+EMP1214,rahul verma,hr,,36.0,2020-11-20
+EMP1215,rahul verma,Sales ,"$78,500",33.0,2021-03-15
+EMP1216,Divya Nair ,IT,"$250,000",41.0,2022-01-15
+EMP1217,Divya Nair ,IT,"$250,000",51.0,2020-11-20
+EMP1218, arun kumar , Finance ,49000,59.0,2020-11-20
+EMP1219, arun kumar , Finance ,"$250,000",24.0,2021-03-15
+EMP1220,PRIYA SHARMA,sales,"$55,000",49.0,2021-03-15
+EMP1221, arun kumar ,hr,"$250,000",47.0,2021-03-15
+EMP1222,rahul verma,sales,49000,51.0,2022-01-15
+EMP1223,Divya Nair , Finance ,"$42,000",34.0,not_a_date
+EMP1224, arun kumar ,Sales ,"$78,500",34.0,2021-03-15
+EMP1225, arun kumar , Finance ,"$78,500",23.0,not_a_date
+EMP1226,PRIYA SHARMA,hr,"$250,000",58.0,2022-01-15
+EMP1227,PRIYA SHARMA, Finance ,62000,59.0,not_a_date
+EMP1228,rahul verma,hr,"$78,500",,2023-07-01
+EMP1229,Divya Nair ,hr,"$42,000",57.0,not_a_date
+EMP1230,PRIYA SHARMA,hr,"$250,000",47.0,
+EMP1231, arun kumar ,hr,49000,32.0,2022-01-15
+EMP1232,Divya Nair ,hr,"$42,000",29.0,2021-03-15
+EMP1233,Divya Nair ,Sales ,"$250,000",43.0,2023-07-01
+EMP1234, arun kumar ,sales,"$42,000",41.0,2021-03-15
+EMP1235,PRIYA SHARMA,IT,"$78,500",29.0,2021-03-15
+EMP1236, arun kumar ,sales,49000,50.0,2021-03-15
+EMP1237,Divya Nair ,hr,"$250,000",47.0,2020-11-20
+EMP1238,karthik rao,Sales ,"$55,000",51.0,2023-07-01
+EMP1239,karthik rao, Finance ,49000,38.0,2021-03-15
+EMP1240,rahul verma,Sales ,"$55,000",41.0,2021-03-15
+EMP1241, arun kumar ,hr,"$42,000",37.0,2021-03-15
+EMP1242, arun kumar ,Sales ,62000,28.0,2022-01-15
+EMP1243,rahul verma,Sales ,49000,37.0,2020-11-20
+EMP1244,rahul verma,hr,"$42,000",48.0,2022-01-15
+EMP1245,rahul verma,Sales ,"$55,000",44.0,2020-11-20
+EMP1246,Divya Nair ,IT,"$78,500",45.0,2021-03-15
+EMP1247, arun kumar ,IT,"$78,500",30.0,2023-07-01
+EMP1248,Divya Nair ,Sales ,62000,56.0,not_a_date
+EMP1249,rahul verma, Finance ,49000,41.0,not_a_date
+EMP1250, arun kumar ,,49000,58.0,2021-03-15
+EMP1251,Divya Nair ,IT,49000,38.0,2022-01-15
+EMP1252,Divya Nair , Finance ,,52.0,2023-07-01
+EMP1253,rahul verma,Sales ,62000,29.0,2020-11-20
+EMP1254, arun kumar , Finance ,49000,36.0,2021-03-15
+EMP1255,rahul verma,sales,"$42,000",52.0,2023-07-01
+EMP1256, arun kumar ,IT,"$78,500",51.0,2023-07-01
+EMP1257,karthik rao,Sales ,"$55,000",41.0,2020-11-20
+EMP1258,PRIYA SHARMA,hr,"$42,000",33.0,2023-07-01
+EMP1259,PRIYA SHARMA,Sales ,,38.0,2022-01-15
+EMP1260,PRIYA SHARMA,hr,"$78,500",51.0,2022-01-15
+EMP1261,rahul verma,Sales ,"$55,000",50.0,2022-01-15
+EMP1262,karthik rao, Finance ,"$78,500",40.0,2023-07-01
+EMP1263, arun kumar , Finance ,62000,32.0,2022-01-15
+EMP1264,Divya Nair , Finance ,"$55,000",55.0,2020-11-20
+EMP1265, arun kumar ,sales,"$78,500",28.0,2023-07-01
+EMP1266,Divya Nair ,hr,"$250,000",55.0,not_a_date
+EMP1267, arun kumar , Finance ,"$42,000",41.0,2023-07-01
+EMP1268,karthik rao,sales,"$78,500",59.0,
+EMP1269,Divya Nair ,hr,62000,,not_a_date
+EMP1270,rahul verma,Sales ,49000,31.0,2023-07-01
+EMP1271, arun kumar ,sales,"$78,500",53.0,2022-01-15
+EMP1272, arun kumar ,IT,49000,36.0,2021-03-15
+EMP1273,Divya Nair ,sales,"$250,000",58.0,2021-03-15
+EMP1274,rahul verma,sales,"$78,500",41.0,2022-01-15
+EMP1275,rahul verma,hr,"$55,000",24.0,2021-03-15
+EMP1276,karthik rao,Sales ,49000,58.0,2021-03-15
+EMP1277,rahul verma,IT,"$250,000",29.0,2022-01-15
+EMP1278,rahul verma, Finance ,"$55,000",44.0,2022-01-15
+EMP1279,rahul verma, Finance ,"$55,000",32.0,2023-07-01
+EMP1280,PRIYA SHARMA,sales,"$55,000",,2023-07-01
+EMP1281,karthik rao,hr,"$55,000",50.0,2022-01-15
+EMP1282, arun kumar ,hr,,51.0,2020-11-20
+EMP1283,Divya Nair , Finance ,"$42,000",31.0,2021-03-15
+EMP1284, arun kumar ,IT,"$78,500",49.0,2023-07-01
+EMP1285,karthik rao,Sales ,"$78,500",,2021-03-15
+EMP1286,Divya Nair ,IT,"$250,000",34.0,not_a_date
+EMP1287,karthik rao,Sales ,"$250,000",53.0,2022-01-15
+EMP1288,rahul verma, Finance ,"$42,000",57.0,2020-11-20
+EMP1289,Divya Nair ,Sales ,"$250,000",58.0,not_a_date
+EMP1290,rahul verma,hr,62000,47.0,not_a_date
+EMP1291, arun kumar ,sales,"$42,000",43.0,not_a_date
+EMP1292, arun kumar ,sales,"$250,000",25.0,2022-01-15
+EMP1293,Divya Nair , Finance ,"$42,000",52.0,2023-07-01
+EMP1294,Divya Nair ,hr,"$78,500",39.0,2022-01-15
+EMP1295,karthik rao,IT,"$78,500",59.0,2023-07-01
+EMP1296,karthik rao,hr,"$42,000",45.0,not_a_date
+EMP1297,rahul verma,sales,62000,44.0,not_a_date
+EMP1298,Divya Nair ,sales,62000,43.0,
+EMP1299, arun kumar ,hr,"$42,000",23.0,2023-07-01
+EMP1300,karthik rao,hr,"$250,000",52.0,not_a_date
+EMP1301,karthik rao,sales,,32.0,2021-03-15
+EMP1302, arun kumar ,IT,62000,49.0,2020-11-20
+EMP1303,karthik rao, Finance ,"$55,000",53.0,2022-01-15
+EMP1304,rahul verma, Finance ,"$78,500",26.0,2020-11-20
+EMP1305,Divya Nair ,hr,"$42,000",59.0,2021-03-15
+EMP1306, arun kumar , Finance ,"$55,000",31.0,2023-07-01
+EMP1307,Divya Nair ,sales,"$42,000",45.0,2022-01-15
+EMP1308,karthik rao,sales,"$78,500",56.0,2022-01-15
+EMP1309,karthik rao,hr,"$78,500",44.0,2023-07-01
+EMP1310, arun kumar ,hr,62000,,2020-11-20
+EMP1311,rahul verma,hr,62000,22.0,not_a_date
+EMP1312,PRIYA SHARMA,IT,"$55,000",52.0,2020-11-20
+EMP1313, arun kumar , Finance ,"$42,000",52.0,2021-03-15
+EMP1314,PRIYA SHARMA,hr,"$78,500",55.0,not_a_date
+EMP1315,PRIYA SHARMA,Sales ,"$55,000",30.0,2020-11-20
+EMP1316,rahul verma,Sales ,49000,43.0,2023-07-01
+EMP1317,PRIYA SHARMA,sales,"$55,000",34.0,2021-03-15
+EMP1318,PRIYA SHARMA, Finance ,"$250,000",46.0,2021-03-15
+EMP1319,rahul verma,hr,"$55,000",39.0,2021-03-15
+EMP1320,PRIYA SHARMA,Sales ,"$250,000",33.0,not_a_date
+EMP1321,PRIYA SHARMA, Finance ,"$250,000",38.0,2022-01-15
+EMP1322,PRIYA SHARMA,sales,,36.0,not_a_date
+EMP1323, arun kumar ,IT,49000,36.0,2020-11-20
+EMP1324, arun kumar , Finance ,"$55,000",36.0,2022-01-15
+EMP1325, arun kumar , Finance ,"$55,000",34.0,2020-11-20
+EMP1326,rahul verma,IT,49000,38.0,2022-01-15
+EMP1327,karthik rao, Finance ,"$78,500",,not_a_date
+EMP1328,PRIYA SHARMA,sales,62000,30.0,2021-03-15
+EMP1329,PRIYA SHARMA,sales,"$55,000",41.0,2023-07-01
+EMP1330,rahul verma,IT,62000,47.0,2021-03-15
+EMP1331,PRIYA SHARMA,hr,"$42,000",48.0,not_a_date
+EMP1332, arun kumar ,,"$42,000",42.0,2022-01-15
+EMP1333,karthik rao,hr,49000,39.0,2021-03-15
+EMP1334,Divya Nair ,,"$42,000",34.0,not_a_date
+EMP1335,PRIYA SHARMA,Sales ,"$42,000",37.0,2020-11-20
+EMP1336, arun kumar ,IT,"$78,500",30.0,2023-07-01
+EMP1337,Divya Nair ,IT,"$78,500",33.0,2021-03-15
+EMP1338,karthik rao,Sales ,"$78,500",59.0,2022-01-15
+EMP1339,Divya Nair ,sales,"$42,000",40.0,2020-11-20
+EMP1340, arun kumar ,Sales ,49000,28.0,not_a_date
+EMP1341,Divya Nair , Finance ,"$250,000",56.0,2023-07-01
+EMP1342,rahul verma,sales,"$250,000",39.0,2022-01-15
+EMP1343,Divya Nair ,IT,62000,37.0,not_a_date
+EMP1344,PRIYA SHARMA,Sales ,"$250,000",25.0,not_a_date
+EMP1345,PRIYA SHARMA,hr,"$250,000",46.0,2021-03-15
+EMP1346,rahul verma,hr,"$78,500",53.0,2021-03-15
+EMP1347, arun kumar , Finance ,"$78,500",34.0,2022-01-15
+EMP1348,PRIYA SHARMA,hr,"$42,000",38.0,not_a_date
+EMP1349,karthik rao,Sales ,62000,58.0,2021-03-15
+EMP1350,PRIYA SHARMA,Sales ,"$55,000",27.0,2023-07-01
+EMP1351,PRIYA SHARMA,hr,,40.0,2023-07-01
+EMP1352, arun kumar ,Sales ,62000,34.0,not_a_date
+EMP1353,Divya Nair , Finance ,49000,47.0,2021-03-15
+EMP1354,PRIYA SHARMA,sales,"$42,000",35.0,2022-01-15
+EMP1355,rahul verma, Finance ,49000,,2022-01-15
+EMP1356,Divya Nair , Finance ,62000,25.0,2022-01-15
+EMP1357,karthik rao,Sales ,62000,29.0,2023-07-01
+EMP1358, arun kumar ,sales,62000,46.0,2021-03-15
+EMP1359,karthik rao,Sales ,"$250,000",34.0,2021-03-15
+EMP1360,Divya Nair ,IT,49000,53.0,2023-07-01
+EMP1361,Divya Nair ,,62000,59.0,2022-01-15
+EMP1362,Divya Nair ,Sales ,"$78,500",59.0,2022-01-15
+EMP1363,karthik rao,Sales ,"$42,000",49.0,not_a_date
+EMP1364,Divya Nair ,sales,"$42,000",51.0,2020-11-20
+EMP1365,karthik rao,Sales ,"$78,500",24.0,2021-03-15
+EMP1366,Divya Nair ,sales,"$42,000",49.0,
+EMP1367,rahul verma,hr,"$250,000",24.0,2021-03-15
+EMP1368,Divya Nair ,IT,"$250,000",55.0,2020-11-20
+EMP1369,karthik rao,sales,"$55,000",37.0,not_a_date
+EMP1370,PRIYA SHARMA,hr,"$55,000",43.0,2020-11-20
+EMP1371,Divya Nair ,sales,"$55,000",53.0,2022-01-15
+EMP1372,PRIYA SHARMA,sales,"$42,000",59.0,2022-01-15
+EMP1373,rahul verma,IT,"$250,000",29.0,2021-03-15
+EMP1374, arun kumar , Finance ,"$250,000",29.0,2023-07-01
+EMP1375,rahul verma, Finance ,"$250,000",27.0,2021-03-15
+EMP1376,Divya Nair ,sales,"$78,500",35.0,2023-07-01
+EMP1377,PRIYA SHARMA,Sales ,"$250,000",53.0,2020-11-20
+EMP1378,PRIYA SHARMA,hr,,56.0,2022-01-15
+EMP1379,karthik rao,Sales ,"$55,000",31.0,2023-07-01
+EMP1380,PRIYA SHARMA,Sales ,"$55,000",24.0,
+EMP1381,karthik rao,sales,"$42,000",33.0,2022-01-15
+EMP1382, arun kumar ,sales,"$55,000",52.0,2023-07-01
+EMP1383,Divya Nair ,sales,"$42,000",50.0,
+EMP1384,karthik rao,sales,62000,26.0,2021-03-15
+EMP1385, arun kumar , Finance ,,46.0,2021-03-15
+EMP1386,PRIYA SHARMA,sales,49000,52.0,2020-11-20
+EMP1387,PRIYA SHARMA, Finance ,"$42,000",42.0,2021-03-15
+EMP1388, arun kumar , Finance ,49000,41.0,not_a_date
+EMP1389,PRIYA SHARMA,sales,49000,43.0,
+EMP1390, arun kumar ,IT,62000,25.0,2020-11-20
+EMP1391,karthik rao,hr,"$42,000",34.0,2021-03-15
+EMP1392,karthik rao,Sales ,62000,41.0,2022-01-15
+EMP1393, arun kumar , Finance ,49000,34.0,2023-07-01
+EMP1394,karthik rao,hr,"$42,000",38.0,2021-03-15
+EMP1395,karthik rao,IT,49000,57.0,2022-01-15
+EMP1396,karthik rao,Sales ,"$250,000",,not_a_date
+EMP1397,rahul verma,Sales ,"$42,000",22.0,2023-07-01
+EMP1398,Divya Nair , Finance ,"$42,000",36.0,not_a_date
+EMP1399,PRIYA SHARMA,sales,49000,34.0,2022-01-15
+EMP1400,rahul verma,IT,"$250,000",38.0,not_a_date
+EMP1401,karthik rao, Finance ,"$78,500",45.0,2022-01-15
+EMP1402, arun kumar ,IT,62000,29.0,2022-01-15
+EMP1403,karthik rao,sales,49000,48.0,not_a_date
+EMP1404,Divya Nair ,sales,"$42,000",44.0,2022-01-15
+EMP1405,karthik rao, Finance ,62000,29.0,2021-03-15
+EMP1406, arun kumar ,sales,62000,29.0,2022-01-15
+EMP1407,Divya Nair ,hr,62000,47.0,2020-11-20
+EMP1408,karthik rao,Sales ,"$78,500",34.0,2022-01-15
+EMP1409,Divya Nair , Finance ,"$55,000",58.0,2020-11-20
+EMP1410,PRIYA SHARMA,IT,49000,49.0,2022-01-15
+EMP1411,PRIYA SHARMA,hr,"$55,000",46.0,2022-01-15
+EMP1412,karthik rao, Finance ,"$55,000",37.0,not_a_date
+EMP1413,Divya Nair ,sales,"$55,000",23.0,2021-03-15
+EMP1414, arun kumar ,sales,62000,39.0,2021-03-15
+EMP1415,karthik rao,sales,"$250,000",38.0,2023-07-01
+EMP1416,PRIYA SHARMA,sales,62000,51.0,not_a_date
+EMP1417,PRIYA SHARMA,IT,62000,34.0,not_a_date
+EMP1418,karthik rao,hr,"$42,000",53.0,2021-03-15
+EMP1419,Divya Nair ,Sales ,"$42,000",50.0,not_a_date
+EMP1420,PRIYA SHARMA,IT,"$55,000",51.0,2021-03-15
+EMP1421,Divya Nair ,IT,62000,39.0,not_a_date
+EMP1422,PRIYA SHARMA,Sales ,"$55,000",34.0,2022-01-15
+EMP1423,PRIYA SHARMA,Sales ,"$42,000",42.0,2021-03-15
+EMP1424,rahul verma,sales,"$250,000",51.0,2021-03-15
+EMP1425,PRIYA SHARMA,IT,49000,42.0,2020-11-20
+EMP1426, arun kumar , Finance ,"$55,000",38.0,not_a_date
+EMP1427,karthik rao,Sales ,"$250,000",40.0,not_a_date
+EMP1428,karthik rao,Sales ,49000,36.0,2021-03-15
+EMP1429,Divya Nair ,hr,"$78,500",30.0,2022-01-15
+EMP1430,PRIYA SHARMA, Finance ,"$55,000",31.0,2022-01-15
+EMP1431, arun kumar , Finance ,"$55,000",52.0,2022-01-15
+EMP1432,Divya Nair ,Sales ,"$78,500",44.0,not_a_date
+EMP1433,rahul verma,sales,"$78,500",51.0,2020-11-20
+EMP1434,Divya Nair ,hr,"$55,000",54.0,2021-03-15
+EMP1435,Divya Nair , Finance ,"$78,500",30.0,2023-07-01
+EMP1436,PRIYA SHARMA,Sales ,62000,22.0,2020-11-20
+EMP1437,rahul verma, Finance ,49000,56.0,2023-07-01
+EMP1438,Divya Nair ,hr,49000,32.0,2020-11-20
+EMP1439, arun kumar ,hr,49000,55.0,2022-01-15
+EMP1440, arun kumar ,IT,62000,37.0,not_a_date
+EMP1441,karthik rao,Sales ,"$78,500",30.0,2023-07-01
+EMP1442,rahul verma,hr,"$250,000",53.0,2020-11-20
+EMP1443,rahul verma,IT,"$78,500",36.0,not_a_date
+EMP1444,karthik rao,IT,"$55,000",33.0,2023-07-01
+EMP1445,Divya Nair ,,"$42,000",54.0,2021-03-15
+EMP1446,rahul verma, Finance ,49000,35.0,2020-11-20
+EMP1447, arun kumar ,IT,"$78,500",29.0,2021-03-15
+EMP1448, arun kumar , Finance ,"$250,000",29.0,2022-01-15
+EMP1449,PRIYA SHARMA,hr,"$55,000",,2021-03-15
+EMP1450,rahul verma,sales,62000,33.0,2021-03-15
+EMP1451,Divya Nair ,hr,62000,22.0,2020-11-20
+EMP1452,karthik rao,IT,"$250,000",32.0,2022-01-15
+EMP1453,karthik rao,IT,"$55,000",52.0,2021-03-15
+EMP1454,Divya Nair ,hr,49000,38.0,not_a_date
+EMP1455,PRIYA SHARMA, Finance ,"$78,500",54.0,2023-07-01
+EMP1456,karthik rao, Finance ,"$55,000",53.0,2021-03-15
+EMP1457,rahul verma,IT,62000,50.0,2022-01-15
+EMP1458,PRIYA SHARMA,Sales ,"$250,000",42.0,2021-03-15
+EMP1459,rahul verma, Finance ,"$250,000",42.0,2023-07-01
+EMP1460, arun kumar ,hr,"$78,500",44.0,2022-01-15
+EMP1461,PRIYA SHARMA, Finance ,"$250,000",27.0,2020-11-20
+EMP1462,karthik rao,hr,"$250,000",43.0,2022-01-15
+EMP1463,PRIYA SHARMA,IT,"$55,000",59.0,2020-11-20
+EMP1464,PRIYA SHARMA, Finance ,49000,58.0,2022-01-15
+EMP1465,PRIYA SHARMA,hr,"$78,500",29.0,2023-07-01
+EMP1466,PRIYA SHARMA,IT,"$55,000",56.0,2023-07-01
+EMP1467,rahul verma,Sales ,49000,32.0,2022-01-15
+EMP1468, arun kumar ,hr,"$55,000",45.0,2021-03-15
+EMP1469,Divya Nair ,Sales ,"$42,000",42.0,2023-07-01
+EMP1470,PRIYA SHARMA,Sales ,"$55,000",23.0,2020-11-20
+EMP1471,karthik rao,sales,"$250,000",40.0,2020-11-20
+EMP1472,PRIYA SHARMA, Finance ,49000,49.0,not_a_date
+EMP1473,karthik rao,,"$78,500",38.0,2020-11-20
+EMP1474,rahul verma,Sales ,"$78,500",27.0,not_a_date
+EMP1475,karthik rao,sales,49000,40.0,2022-01-15
+EMP1476,Divya Nair ,IT,"$250,000",59.0,2022-01-15
+EMP1477, arun kumar ,hr,62000,49.0,2022-01-15
+EMP1478,karthik rao,Sales ,,23.0,2021-03-15
+EMP1479,karthik rao, Finance ,"$250,000",59.0,2021-03-15
+EMP1480, arun kumar ,sales,"$42,000",58.0,not_a_date
+EMP1481,Divya Nair ,Sales ,49000,25.0,2020-11-20
+EMP1482,PRIYA SHARMA, Finance ,"$55,000",43.0,2020-11-20
+EMP1483,karthik rao,Sales ,"$78,500",47.0,2022-01-15
+EMP1484, arun kumar ,hr,62000,57.0,2023-07-01
+EMP1485,rahul verma,hr,"$42,000",34.0,2021-03-15
+EMP1486, arun kumar ,hr,"$78,500",53.0,2021-03-15
+EMP1487,rahul verma,sales,49000,38.0,2022-01-15
+EMP1488,Divya Nair ,hr,"$55,000",57.0,2021-03-15
+EMP1489,PRIYA SHARMA, Finance ,49000,40.0,2022-01-15
+EMP1490, arun kumar ,Sales ,"$55,000",,not_a_date
+EMP1491,karthik rao,IT,"$250,000",49.0,2020-11-20
+EMP1492,Divya Nair , Finance ,62000,22.0,2023-07-01
+EMP1493, arun kumar , Finance ,"$250,000",39.0,2020-11-20
+EMP1494,karthik rao,hr,"$250,000",,2020-11-20
+EMP1495, arun kumar ,sales,49000,33.0,not_a_date
+EMP1496,rahul verma,Sales ,62000,,2021-03-15
+EMP1497, arun kumar ,sales,"$55,000",45.0,2023-07-01
+EMP1498, arun kumar ,Sales ,"$55,000",37.0,2021-03-15
+EMP1499, arun kumar ,Sales ,"$42,000",25.0,2020-11-20
+EMP1500,Divya Nair ,sales,"$78,500",59.0,2022-01-15
+EMP1501, arun kumar , Finance ,"$42,000",48.0,2020-11-20
+EMP1502,karthik rao,Sales ,"$42,000",30.0,2021-03-15
+EMP1503,rahul verma,sales,"$55,000",37.0,2020-11-20
+EMP1504,rahul verma,Sales ,49000,33.0,2022-01-15
+EMP1505, arun kumar ,IT,,52.0,not_a_date
+EMP1506,Divya Nair , Finance ,"$250,000",45.0,2021-03-15
+EMP1507,Divya Nair ,hr,"$250,000",35.0,2020-11-20
+EMP1508,karthik rao,Sales ,62000,46.0,2021-03-15
+EMP1509, arun kumar ,IT,"$55,000",55.0,not_a_date
+EMP1510,rahul verma,hr,49000,24.0,2020-11-20
+EMP1511,Divya Nair ,hr,62000,45.0,2020-11-20
+EMP1512, arun kumar ,Sales ,"$78,500",30.0,2021-03-15
+EMP1513,Divya Nair ,sales,49000,47.0,
+EMP1514,Divya Nair ,Sales ,,41.0,2022-01-15
+EMP1515,rahul verma,IT,49000,31.0,not_a_date
+EMP1516,PRIYA SHARMA,hr,49000,40.0,2022-01-15
+EMP1517,karthik rao,Sales ,"$250,000",24.0,2020-11-20
+EMP1518,karthik rao,sales,49000,45.0,2021-03-15
+EMP1519,rahul verma,Sales ,"$42,000",26.0,
+EMP1520,Divya Nair , Finance ,"$42,000",24.0,2020-11-20
+EMP1521, arun kumar ,sales,"$55,000",48.0,2023-07-01
+EMP1522,Divya Nair ,IT,49000,37.0,2023-07-01
+EMP1523,rahul verma,hr,"$250,000",36.0,
+EMP1524,karthik rao,Sales ,49000,56.0,2021-03-15
+EMP1525,Divya Nair ,sales,"$78,500",33.0,2020-11-20
+EMP1526,karthik rao, Finance ,"$78,500",47.0,2023-07-01
+EMP1527, arun kumar ,sales,"$250,000",55.0,2021-03-15
+EMP1528,karthik rao, Finance ,"$55,000",44.0,2020-11-20
+EMP1529,karthik rao,IT,"$55,000",52.0,not_a_date
+EMP1530,PRIYA SHARMA,hr,"$42,000",41.0,not_a_date
+EMP1531,PRIYA SHARMA,IT,"$42,000",33.0,2020-11-20
+EMP1532,PRIYA SHARMA,Sales ,62000,44.0,2021-03-15
+EMP1533,karthik rao,sales,"$250,000",,2020-11-20
+EMP1534,rahul verma, Finance ,49000,44.0,2020-11-20
+EMP1535,karthik rao, Finance ,"$250,000",22.0,2023-07-01
+EMP1536,rahul verma,sales,62000,46.0,not_a_date
+EMP1537,rahul verma,sales,"$42,000",23.0,2023-07-01
+EMP1538,PRIYA SHARMA,Sales ,"$250,000",51.0,2023-07-01
+EMP1539,Divya Nair ,IT,"$250,000",24.0,2020-11-20
+EMP1540, arun kumar , Finance ,"$42,000",,2023-07-01
+EMP1541,PRIYA SHARMA,Sales ,62000,46.0,
+EMP1542,PRIYA SHARMA,IT,"$42,000",41.0,2023-07-01
+EMP1543,Divya Nair ,Sales ,"$55,000",43.0,not_a_date
+EMP1544, arun kumar , Finance ,49000,42.0,2023-07-01
+EMP1545,karthik rao,sales,"$42,000",54.0,not_a_date
+EMP1546,karthik rao,sales,62000,59.0,2023-07-01
+EMP1547,PRIYA SHARMA,IT,"$78,500",36.0,2023-07-01
+EMP1548, arun kumar ,hr,"$55,000",36.0,2021-03-15
+EMP1549,PRIYA SHARMA,IT,"$78,500",46.0,not_a_date
+EMP1550,rahul verma,,"$42,000",42.0,not_a_date
+EMP1551,PRIYA SHARMA,Sales ,"$55,000",45.0,
+EMP1552,PRIYA SHARMA,Sales ,49000,26.0,2022-01-15
+EMP1553,karthik rao,,"$42,000",27.0,2023-07-01
+EMP1554,karthik rao,hr,49000,44.0,not_a_date
+EMP1555,karthik rao, Finance ,,25.0,
+EMP1556,rahul verma,sales,"$78,500",48.0,2021-03-15
+EMP1557,karthik rao,hr,,39.0,not_a_date
+EMP1558, arun kumar ,IT,49000,42.0,not_a_date
+EMP1559,Divya Nair ,sales,62000,49.0,2022-01-15
+EMP1560, arun kumar ,,49000,56.0,2023-07-01
+EMP1561, arun kumar ,IT,62000,43.0,2021-03-15
+EMP1562,karthik rao,sales,"$42,000",44.0,not_a_date
+EMP1563,Divya Nair ,hr,"$55,000",24.0,2023-07-01
+EMP1564,Divya Nair , Finance ,49000,31.0,2021-03-15
+EMP1565,Divya Nair ,sales,49000,46.0,2020-11-20
+EMP1566,rahul verma,hr,"$55,000",29.0,2020-11-20
+EMP1567,karthik rao,Sales ,49000,32.0,2021-03-15
+EMP1568,Divya Nair ,hr,62000,26.0,2022-01-15
+EMP1569,rahul verma, Finance ,49000,58.0,
+EMP1570,PRIYA SHARMA,hr,"$78,500",59.0,2021-03-15
+EMP1571,PRIYA SHARMA,IT,"$42,000",50.0,2022-01-15
+EMP1572,rahul verma, Finance ,"$250,000",26.0,2022-01-15
+EMP1573,rahul verma,Sales ,62000,30.0,2023-07-01
+EMP1574,karthik rao,IT,"$78,500",23.0,2023-07-01
+EMP1575,karthik rao,hr,"$42,000",,2022-01-15
+EMP1576,PRIYA SHARMA, Finance ,"$55,000",51.0,2020-11-20
+EMP1577,Divya Nair ,Sales ,62000,32.0,2020-11-20
+EMP1578,PRIYA SHARMA,IT,,49.0,2021-03-15
+EMP1579,Divya Nair ,,"$42,000",33.0,not_a_date
+EMP1580,Divya Nair ,hr,"$250,000",47.0,2021-03-15
+EMP1581,karthik rao,Sales ,"$55,000",34.0,2021-03-15
+EMP1582, arun kumar ,sales,"$55,000",29.0,not_a_date
+EMP1583, arun kumar ,IT,62000,49.0,2022-01-15
+EMP1584,rahul verma,Sales ,49000,51.0,2020-11-20
+EMP1585,karthik rao,hr,"$55,000",30.0,2021-03-15
+EMP1586,Divya Nair ,hr,"$42,000",52.0,not_a_date
+EMP1587, arun kumar ,Sales ,49000,42.0,2023-07-01
+EMP1588,Divya Nair ,hr,"$78,500",55.0,2021-03-15
+EMP1589, arun kumar , Finance ,"$250,000",52.0,2020-11-20
+EMP1590, arun kumar , Finance ,49000,46.0,2022-01-15
+EMP1591, arun kumar , Finance ,"$250,000",33.0,2021-03-15
+EMP1592,karthik rao,sales,49000,22.0,2021-03-15
+EMP1593,PRIYA SHARMA,Sales ,"$78,500",43.0,not_a_date
+EMP1594,Divya Nair ,sales,"$55,000",58.0,2023-07-01
+EMP1595,karthik rao,hr,"$78,500",22.0,2023-07-01
+EMP1596,karthik rao,sales,"$55,000",22.0,2022-01-15
+EMP1597,karthik rao,hr,"$55,000",42.0,2020-11-20
+EMP1598,karthik rao,hr,"$250,000",36.0,2022-01-15
+EMP1599,karthik rao,IT,"$42,000",38.0,2021-03-15
+EMP1600,rahul verma,,"$78,500",43.0,2021-03-15
+EMP1601,Divya Nair ,hr,49000,59.0,2023-07-01
+EMP1602,karthik rao,IT,"$78,500",56.0,2020-11-20
+EMP1603,Divya Nair , Finance ,"$250,000",37.0,not_a_date
+EMP1604,rahul verma,hr,"$55,000",29.0,2020-11-20
+EMP1605,rahul verma,hr,"$250,000",38.0,
+EMP1606,Divya Nair ,sales,62000,38.0,not_a_date
+EMP1607, arun kumar ,sales,62000,47.0,2020-11-20
+EMP1608,PRIYA SHARMA, Finance ,49000,34.0,2020-11-20
+EMP1609, arun kumar ,hr,"$250,000",38.0,not_a_date
+EMP1610, arun kumar ,Sales ,49000,59.0,2021-03-15
+EMP1611, arun kumar ,sales,49000,38.0,2020-11-20
+EMP1612,karthik rao, Finance ,62000,35.0,not_a_date
+EMP1613,rahul verma,hr,49000,27.0,2021-03-15
+EMP1614, arun kumar ,,62000,56.0,not_a_date
+EMP1615,rahul verma,Sales ,"$55,000",35.0,not_a_date
+EMP1616,Divya Nair , Finance ,"$250,000",29.0,2020-11-20
+EMP1617,PRIYA SHARMA,hr,49000,36.0,2021-03-15
+EMP1618,Divya Nair ,sales,62000,48.0,2020-11-20
+EMP1619,Divya Nair ,Sales ,"$78,500",34.0,2022-01-15
+EMP1620,karthik rao, Finance ,49000,52.0,2022-01-15
+EMP1621,PRIYA SHARMA,Sales ,"$42,000",56.0,2021-03-15
+EMP1622,Divya Nair ,sales,"$55,000",27.0,not_a_date
+EMP1623,Divya Nair , Finance ,"$55,000",26.0,2020-11-20
+EMP1624,PRIYA SHARMA,Sales ,"$78,500",43.0,2020-11-20
+EMP1625,PRIYA SHARMA,IT,,44.0,2021-03-15
+EMP1626,Divya Nair ,sales,49000,46.0,2021-03-15
+EMP1627,PRIYA SHARMA,sales,62000,55.0,2022-01-15
+EMP1628,Divya Nair ,sales,"$55,000",47.0,2023-07-01
+EMP1629,Divya Nair ,IT,62000,26.0,2021-03-15
+EMP1630,karthik rao,IT,"$55,000",47.0,2023-07-01
+EMP1631, arun kumar ,hr,62000,,2021-03-15
+EMP1632,Divya Nair ,Sales ,"$78,500",27.0,not_a_date
+EMP1633,rahul verma,hr,"$250,000",27.0,not_a_date
+EMP1634, arun kumar ,Sales ,"$78,500",39.0,2022-01-15
+EMP1635, arun kumar ,IT,"$78,500",25.0,2022-01-15
+EMP1636, arun kumar ,IT,"$250,000",38.0,2023-07-01
+EMP1637,karthik rao,hr,"$250,000",35.0,2021-03-15
+EMP1638,Divya Nair , Finance ,49000,,2020-11-20
+EMP1639,karthik rao,hr,49000,34.0,2022-01-15
+EMP1640,Divya Nair ,Sales ,"$78,500",28.0,2020-11-20
+EMP1641,karthik rao,hr,"$78,500",36.0,2020-11-20
+EMP1642,karthik rao,sales,"$55,000",40.0,2021-03-15
+EMP1643,rahul verma,Sales ,"$55,000",56.0,2023-07-01
+EMP1644,karthik rao,Sales ,49000,38.0,2021-03-15
+EMP1645,PRIYA SHARMA, Finance ,"$42,000",56.0,2022-01-15
+EMP1646,rahul verma,IT,"$42,000",40.0,2020-11-20
+EMP1647,karthik rao,Sales ,49000,41.0,2021-03-15
+EMP1648, arun kumar ,IT,,57.0,2021-03-15
+EMP1649,PRIYA SHARMA,hr,"$55,000",56.0,2021-03-15
+EMP1650,PRIYA SHARMA,,"$42,000",53.0,2022-01-15
+EMP1651,PRIYA SHARMA, Finance ,62000,45.0,2023-07-01
+EMP1652,rahul verma,IT,62000,38.0,2021-03-15
+EMP1653,karthik rao,Sales ,"$55,000",28.0,2022-01-15
+EMP1654,karthik rao,IT,62000,22.0,2020-11-20
+EMP1655, arun kumar ,Sales ,"$250,000",56.0,not_a_date
+EMP1656, arun kumar ,IT,49000,53.0,2022-01-15
+EMP1657,PRIYA SHARMA,,49000,57.0,not_a_date
+EMP1658, arun kumar ,hr,"$55,000",34.0,2021-03-15
+EMP1659,rahul verma,Sales ,"$78,500",27.0,2021-03-15
+EMP1660,karthik rao,Sales ,"$42,000",35.0,2022-01-15
+EMP1661,PRIYA SHARMA,sales,"$55,000",58.0,not_a_date
+EMP1662, arun kumar ,Sales ,62000,36.0,2021-03-15
+EMP1663,rahul verma,sales,"$42,000",25.0,2020-11-20
+EMP1664,rahul verma, Finance ,"$78,500",37.0,2023-07-01
+EMP1665, arun kumar ,sales,62000,49.0,2023-07-01
+EMP1666,karthik rao,hr,"$250,000",37.0,2021-03-15
+EMP1667, arun kumar ,sales,62000,25.0,not_a_date
+EMP1668,PRIYA SHARMA, Finance ,"$250,000",47.0,2021-03-15
+EMP1669, arun kumar ,hr,"$42,000",49.0,not_a_date
+EMP1670,rahul verma,IT,"$250,000",53.0,2020-11-20
+EMP1671, arun kumar ,IT,"$42,000",23.0,not_a_date
+EMP1672,karthik rao,sales,"$42,000",,2021-03-15
+EMP1673,Divya Nair ,sales,"$42,000",24.0,2020-11-20
+EMP1674, arun kumar , Finance ,"$42,000",29.0,2022-01-15
+EMP1675,karthik rao, Finance ,"$42,000",45.0,2023-07-01
+EMP1676,karthik rao,Sales ,62000,36.0,2021-03-15
+EMP1677,rahul verma, Finance ,,52.0,2021-03-15
+EMP1678,karthik rao,Sales ,62000,30.0,2021-03-15
+EMP1679,karthik rao,hr,,23.0,2020-11-20
+EMP1680,karthik rao,sales,"$250,000",29.0,2022-01-15
+EMP1681,karthik rao,,"$42,000",28.0,not_a_date
+EMP1682,PRIYA SHARMA, Finance ,"$78,500",,2022-01-15
+EMP1683,PRIYA SHARMA,hr,"$42,000",56.0,2020-11-20
+EMP1684,rahul verma,hr,"$42,000",51.0,2021-03-15
+EMP1685, arun kumar ,hr,"$250,000",31.0,2023-07-01
+EMP1686,karthik rao, Finance ,49000,59.0,2021-03-15
+EMP1687, arun kumar ,hr,"$250,000",39.0,not_a_date
+EMP1688, arun kumar ,Sales ,"$78,500",26.0,2023-07-01
+EMP1689,rahul verma, Finance ,49000,50.0,2021-03-15
+EMP1690,karthik rao,hr,"$55,000",55.0,2023-07-01
+EMP1691,karthik rao, Finance ,"$55,000",44.0,2022-01-15
+EMP1692,Divya Nair ,IT,"$78,500",26.0,2020-11-20
+EMP1693, arun kumar ,Sales ,"$250,000",51.0,2021-03-15
+EMP1694, arun kumar ,hr,62000,27.0,not_a_date
+EMP1695,PRIYA SHARMA,IT,"$78,500",25.0,2022-01-15
+EMP1696,Divya Nair ,,49000,50.0,2021-03-15
+EMP1697,PRIYA SHARMA, Finance ,49000,44.0,2022-01-15
+EMP1698,PRIYA SHARMA,IT,"$42,000",27.0,not_a_date
+EMP1699,PRIYA SHARMA,Sales ,"$55,000",53.0,2021-03-15
+EMP1700,rahul verma,Sales ,49000,39.0,not_a_date
+EMP1701,rahul verma,sales,"$78,500",,2023-07-01
+EMP1702,PRIYA SHARMA,Sales ,49000,53.0,not_a_date
+EMP1703,Divya Nair ,IT,"$78,500",30.0,2023-07-01
+EMP1704, arun kumar ,Sales ,62000,58.0,2021-03-15
+EMP1705,Divya Nair , Finance ,"$42,000",31.0,2023-07-01
+EMP1706,karthik rao,sales,"$55,000",41.0,2021-03-15
+EMP1707,rahul verma,IT,49000,,2021-03-15
+EMP1708, arun kumar ,sales,"$78,500",24.0,2020-11-20
+EMP1709, arun kumar ,IT,"$250,000",32.0,2021-03-15
+EMP1710,karthik rao, Finance ,"$55,000",38.0,2023-07-01
+EMP1711,karthik rao,sales,62000,53.0,2020-11-20
+EMP1712,PRIYA SHARMA,hr,"$78,500",25.0,2020-11-20
+EMP1713,rahul verma,IT,"$42,000",25.0,2021-03-15
+EMP1714,rahul verma,hr,"$42,000",38.0,not_a_date
+EMP1715,Divya Nair ,sales,62000,40.0,not_a_date
+EMP1716,PRIYA SHARMA,hr,62000,26.0,2020-11-20
+EMP1717,PRIYA SHARMA,hr,"$42,000",53.0,2021-03-15
+EMP1718,PRIYA SHARMA,sales,49000,43.0,
+EMP1719,PRIYA SHARMA, Finance ,49000,,2021-03-15
+EMP1720,rahul verma,hr,"$78,500",56.0,2021-03-15
+EMP1721,rahul verma,hr,"$250,000",43.0,2020-11-20
+EMP1722,PRIYA SHARMA, Finance ,"$78,500",22.0,2020-11-20
+EMP1723,Divya Nair ,hr,"$250,000",41.0,2022-01-15
+EMP1724, arun kumar ,,62000,43.0,not_a_date
+EMP1725, arun kumar ,hr,"$55,000",32.0,not_a_date
+EMP1726,Divya Nair ,Sales ,"$78,500",,not_a_date
+EMP1727,PRIYA SHARMA, Finance ,"$78,500",24.0,2023-07-01
+EMP1728,rahul verma,hr,"$250,000",30.0,2021-03-15
+EMP1729, arun kumar , Finance ,62000,33.0,2020-11-20
+EMP1730,karthik rao,IT,62000,44.0,not_a_date
+EMP1731,karthik rao,IT,"$250,000",35.0,2022-01-15
+EMP1732,Divya Nair ,hr,62000,54.0,not_a_date
+EMP1733,PRIYA SHARMA, Finance ,"$42,000",39.0,2021-03-15
+EMP1734, arun kumar , Finance ,49000,30.0,2021-03-15
+EMP1735,PRIYA SHARMA, Finance ,"$42,000",44.0,2020-11-20
+EMP1736, arun kumar ,Sales ,"$55,000",31.0,2023-07-01
+EMP1737,Divya Nair ,IT,"$78,500",40.0,2020-11-20
+EMP1738,Divya Nair , Finance ,"$55,000",26.0,not_a_date
+EMP1739,karthik rao, Finance ,"$78,500",44.0,2022-01-15
+EMP1740,PRIYA SHARMA,Sales ,49000,51.0,2020-11-20
+EMP1741,karthik rao,Sales ,62000,,2023-07-01
+EMP1742,PRIYA SHARMA, Finance ,"$42,000",49.0,2020-11-20
+EMP1743,karthik rao,sales,"$250,000",55.0,2021-03-15
+EMP1744,rahul verma, Finance ,"$42,000",46.0,not_a_date
+EMP1745,rahul verma, Finance ,49000,31.0,not_a_date
+EMP1746,rahul verma,Sales ,"$55,000",35.0,not_a_date
+EMP1747,rahul verma,Sales ,"$250,000",51.0,not_a_date
+EMP1748, arun kumar , Finance ,62000,46.0,not_a_date
+EMP1749,rahul verma, Finance ,49000,35.0,not_a_date
+EMP1750,Divya Nair , Finance ,"$250,000",56.0,2022-01-15
+EMP1751,Divya Nair ,Sales ,49000,55.0,2023-07-01
+EMP1752, arun kumar , Finance ,,31.0,not_a_date
+EMP1753,rahul verma,,62000,56.0,2023-07-01
+EMP1754,rahul verma,,"$78,500",32.0,not_a_date
+EMP1755,rahul verma,sales,"$250,000",32.0,2020-11-20
+EMP1756,karthik rao,IT,62000,42.0,not_a_date
+EMP1757,PRIYA SHARMA,sales,49000,42.0,2021-03-15
+EMP1758,karthik rao,hr,62000,43.0,2022-01-15
+EMP1759,PRIYA SHARMA,IT,"$78,500",28.0,2020-11-20
+EMP1760,rahul verma, Finance ,"$42,000",38.0,2020-11-20
+EMP1761,rahul verma,hr,"$250,000",23.0,2021-03-15
+EMP1762,karthik rao, Finance ,"$78,500",33.0,not_a_date
+EMP1763,karthik rao,Sales ,"$55,000",39.0,2022-01-15
+EMP1764,PRIYA SHARMA,hr,"$250,000",32.0,2020-11-20
+EMP1765,Divya Nair ,Sales ,"$78,500",37.0,2022-01-15
+EMP1766,PRIYA SHARMA,hr,49000,39.0,2020-11-20
+EMP1767,karthik rao,hr,"$250,000",56.0,
+EMP1768,karthik rao,Sales ,"$250,000",47.0,2020-11-20
+EMP1769, arun kumar ,IT,62000,37.0,
+EMP1770,karthik rao,sales,49000,27.0,2023-07-01
+EMP1771, arun kumar , Finance ,"$55,000",33.0,not_a_date
+EMP1772,Divya Nair ,hr,"$42,000",,2021-03-15
+EMP1773,PRIYA SHARMA, Finance ,,25.0,2021-03-15
+EMP1774,PRIYA SHARMA,Sales ,62000,23.0,not_a_date
+EMP1775, arun kumar , Finance ,"$78,500",47.0,2021-03-15
+EMP1776,PRIYA SHARMA,Sales ,"$55,000",48.0,not_a_date
+EMP1777,karthik rao, Finance ,"$55,000",48.0,2021-03-15
+EMP1778,rahul verma,sales,"$250,000",36.0,2023-07-01
+EMP1779, arun kumar ,sales,"$55,000",29.0,2021-03-15
+EMP1780,PRIYA SHARMA,sales,,28.0,2020-11-20
+EMP1781, arun kumar ,sales,49000,33.0,not_a_date
+EMP1782, arun kumar ,sales,49000,34.0,2022-01-15
+EMP1783,rahul verma,sales,"$250,000",38.0,2022-01-15
+EMP1784,karthik rao,Sales ,"$42,000",38.0,
+EMP1785, arun kumar ,hr,"$78,500",57.0,2023-07-01
+EMP1786,PRIYA SHARMA, Finance ,"$78,500",42.0,2021-03-15
+EMP1787,Divya Nair ,sales,"$55,000",29.0,2023-07-01
+EMP1788, arun kumar ,Sales ,"$78,500",26.0,2022-01-15
+EMP1789, arun kumar ,Sales ,62000,47.0,not_a_date
+EMP1790,rahul verma,,"$42,000",,not_a_date
+EMP1791,karthik rao,hr,"$55,000",57.0,2023-07-01
+EMP1792,Divya Nair , Finance ,62000,49.0,
+EMP1793,PRIYA SHARMA,hr,"$250,000",50.0,2021-03-15
+EMP1794,Divya Nair ,IT,49000,33.0,2020-11-20
+EMP1795,PRIYA SHARMA,Sales ,"$250,000",58.0,2020-11-20
+EMP1796,karthik rao,IT,49000,51.0,2021-03-15
+EMP1797,PRIYA SHARMA,sales,"$250,000",44.0,2020-11-20
+EMP1798,rahul verma,sales,"$78,500",37.0,2022-01-15
+EMP1799,rahul verma,hr,62000,35.0,2020-11-20
+EMP1800,rahul verma, Finance ,49000,31.0,2021-03-15
+EMP1801,rahul verma,IT,"$55,000",28.0,2020-11-20
+EMP1802,Divya Nair , Finance ,62000,58.0,not_a_date
+EMP1803,karthik rao,hr,"$55,000",50.0,2023-07-01
+EMP1804,PRIYA SHARMA,sales,62000,24.0,2022-01-15
+EMP1805,PRIYA SHARMA, Finance ,62000,36.0,not_a_date
+EMP1806,rahul verma, Finance ,"$250,000",57.0,not_a_date
+EMP1807,rahul verma,sales,49000,40.0,2021-03-15
+EMP1808, arun kumar ,IT,49000,34.0,
+EMP1809,karthik rao,sales,62000,42.0,
+EMP1810,Divya Nair , Finance ,"$78,500",58.0,2022-01-15
+EMP1811,PRIYA SHARMA,IT,,48.0,2021-03-15
+EMP1812, arun kumar ,IT,"$55,000",50.0,2022-01-15
+EMP1813, arun kumar ,sales,"$55,000",41.0,2020-11-20
+EMP1814,PRIYA SHARMA, Finance ,"$250,000",46.0,not_a_date
+EMP1815,Divya Nair ,hr,62000,27.0,2022-01-15
+EMP1816, arun kumar , Finance ,"$55,000",57.0,not_a_date
+EMP1817, arun kumar ,Sales ,"$55,000",23.0,2021-03-15
+EMP1818,karthik rao,hr,"$42,000",43.0,2020-11-20
+EMP1819,Divya Nair ,IT,62000,53.0,2021-03-15
+EMP1820, arun kumar ,hr,"$250,000",37.0,2020-11-20
+EMP1821,Divya Nair ,IT,,39.0,2020-11-20
+EMP1822,PRIYA SHARMA,IT,"$250,000",26.0,not_a_date
+EMP1823,rahul verma,hr,49000,57.0,2021-03-15
+EMP1824, arun kumar ,IT,"$250,000",,2021-03-15
+EMP1825,karthik rao,IT,"$78,500",40.0,2022-01-15
+EMP1826,PRIYA SHARMA,Sales ,"$78,500",44.0,2021-03-15
+EMP1827,Divya Nair , Finance ,"$250,000",,2022-01-15
+EMP1828,PRIYA SHARMA, Finance ,"$78,500",34.0,2023-07-01
+EMP1829, arun kumar ,Sales ,49000,50.0,2023-07-01
+EMP1830,Divya Nair ,hr,62000,57.0,2023-07-01
+EMP1831,rahul verma,sales,"$78,500",43.0,2021-03-15
+EMP1832,PRIYA SHARMA,,"$78,500",57.0,2021-03-15
+EMP1833, arun kumar ,sales,"$250,000",30.0,2022-01-15
+EMP1834,karthik rao,Sales ,49000,40.0,2020-11-20
+EMP1835,Divya Nair ,Sales ,62000,59.0,2022-01-15
+EMP1836,PRIYA SHARMA,IT,"$250,000",27.0,2023-07-01
+EMP1837,PRIYA SHARMA,sales,"$250,000",,2022-01-15
+EMP1838,rahul verma,hr,"$42,000",41.0,2020-11-20
+EMP1839,rahul verma,hr,49000,30.0,2021-03-15
+EMP1840,karthik rao,sales,62000,53.0,2022-01-15
+EMP1841,karthik rao,sales,49000,25.0,2023-07-01
+EMP1842, arun kumar ,sales,62000,39.0,2023-07-01
+EMP1843, arun kumar ,Sales ,49000,26.0,2021-03-15
+EMP1844,karthik rao,Sales ,"$250,000",41.0,2022-01-15
+EMP1845,karthik rao,Sales ,"$250,000",44.0,2020-11-20
+EMP1846,Divya Nair , Finance ,"$55,000",32.0,2021-03-15
+EMP1847,rahul verma,hr,"$78,500",58.0,2022-01-15
+EMP1848, arun kumar ,hr,"$42,000",43.0,not_a_date
+EMP1849,rahul verma,IT,49000,25.0,2023-07-01
+EMP1850,rahul verma,Sales ,"$42,000",50.0,2020-11-20
+EMP1851,karthik rao, Finance ,"$55,000",55.0,2020-11-20
+EMP1852,Divya Nair , Finance ,"$78,500",34.0,2020-11-20
+EMP1853,PRIYA SHARMA,hr,49000,30.0,2023-07-01
+EMP1854,Divya Nair ,Sales ,62000,52.0,2022-01-15
+EMP1855,Divya Nair ,IT,"$78,500",28.0,2021-03-15
+EMP1856,rahul verma,Sales ,"$250,000",25.0,2022-01-15
+EMP1857,Divya Nair ,sales,,40.0,2021-03-15
+EMP1858, arun kumar ,Sales ,"$78,500",51.0,2020-11-20
+EMP1859,rahul verma,sales,"$78,500",52.0,2022-01-15
+EMP1860, arun kumar ,sales,"$250,000",56.0,2020-11-20
+EMP1861,PRIYA SHARMA,IT,49000,42.0,not_a_date
+EMP1862,rahul verma,hr,62000,52.0,2020-11-20
+EMP1863,PRIYA SHARMA,Sales ,"$250,000",40.0,2020-11-20
+EMP1864,rahul verma,sales,62000,52.0,2021-03-15
+EMP1865,karthik rao,Sales ,49000,53.0,not_a_date
+EMP1866,Divya Nair ,hr,"$78,500",23.0,2020-11-20
+EMP1867,karthik rao,hr,62000,31.0,2020-11-20
+EMP1868,PRIYA SHARMA, Finance ,"$55,000",23.0,not_a_date
+EMP1869,Divya Nair ,hr,"$55,000",23.0,not_a_date
+EMP1870,rahul verma,IT,,45.0,2022-01-15
+EMP1871,Divya Nair ,sales,49000,38.0,2021-03-15
+EMP1872, arun kumar , Finance ,"$250,000",53.0,not_a_date
+EMP1873,Divya Nair ,IT,,37.0,
+EMP1874, arun kumar ,Sales ,"$42,000",37.0,2023-07-01
+EMP1875,Divya Nair ,sales,"$250,000",52.0,not_a_date
+EMP1876, arun kumar ,hr,"$42,000",45.0,2021-03-15
+EMP1877,PRIYA SHARMA,sales,"$55,000",22.0,2020-11-20
+EMP1878,karthik rao,Sales ,"$55,000",32.0,2020-11-20
+EMP1879,rahul verma, Finance ,"$250,000",42.0,2020-11-20
+EMP1880,Divya Nair , Finance ,"$55,000",25.0,2020-11-20
+EMP1881,karthik rao, Finance ,49000,28.0,2023-07-01
+EMP1882,rahul verma,hr,"$42,000",47.0,not_a_date
+EMP1883,rahul verma,IT,"$42,000",33.0,2020-11-20
+EMP1884, arun kumar ,IT,"$250,000",52.0,2022-01-15
+EMP1885,PRIYA SHARMA,sales,"$55,000",,2020-11-20
+EMP1886,PRIYA SHARMA,hr,62000,54.0,not_a_date
+EMP1887,karthik rao, Finance ,"$42,000",32.0,2020-11-20
+EMP1888,PRIYA SHARMA, Finance ,"$250,000",49.0,2023-07-01
+EMP1889,Divya Nair ,Sales ,"$250,000",53.0,2021-03-15
+EMP1890,PRIYA SHARMA,Sales ,49000,22.0,2021-03-15
+EMP1891,karthik rao, Finance ,"$78,500",49.0,not_a_date
+EMP1892,PRIYA SHARMA, Finance ,"$78,500",28.0,2021-03-15
+EMP1893,Divya Nair ,hr,"$42,000",23.0,2021-03-15
+EMP1894, arun kumar ,IT,49000,45.0,2022-01-15
+EMP1895,karthik rao,Sales ,49000,25.0,not_a_date
+EMP1896, arun kumar ,IT,49000,40.0,not_a_date
+EMP1897, arun kumar ,,"$42,000",47.0,2021-03-15
+EMP1898, arun kumar , Finance ,"$78,500",32.0,
+EMP1899,rahul verma,IT,49000,32.0,2021-03-15
+EMP1900,rahul verma, Finance ,"$55,000",24.0,2023-07-01
+EMP1901, arun kumar , Finance ,"$250,000",33.0,2020-11-20
+EMP1902,karthik rao,sales,"$250,000",24.0,2023-07-01
+EMP1903,Divya Nair ,IT,62000,48.0,not_a_date
+EMP1904,Divya Nair ,IT,,23.0,2022-01-15
+EMP1905,PRIYA SHARMA, Finance ,"$42,000",37.0,2020-11-20
+EMP1906,karthik rao,hr,"$42,000",23.0,2022-01-15
+EMP1907,rahul verma,sales,"$250,000",51.0,not_a_date
+EMP1908, arun kumar , Finance ,"$55,000",41.0,not_a_date
+EMP1909,PRIYA SHARMA,Sales ,"$78,500",,2022-01-15
+EMP1910,Divya Nair ,Sales ,"$78,500",49.0,2022-01-15
+EMP1911,rahul verma,sales,"$42,000",46.0,2022-01-15
+EMP1912,rahul verma,hr,"$55,000",53.0,not_a_date
+EMP1913, arun kumar , Finance ,,31.0,2021-03-15
+EMP1914,Divya Nair ,IT,"$78,500",54.0,2022-01-15
+EMP1915,karthik rao,sales,"$42,000",34.0,2020-11-20
+EMP1916,rahul verma,hr,49000,58.0,not_a_date
+EMP1917, arun kumar ,IT,"$42,000",37.0,2023-07-01
+EMP1918,karthik rao,Sales ,"$250,000",43.0,2023-07-01
+EMP1919,Divya Nair ,Sales ,"$42,000",41.0,2020-11-20
+EMP1920,rahul verma,IT,"$250,000",,2021-03-15
+EMP1921,karthik rao,sales,"$55,000",37.0,2022-01-15
+EMP1922,karthik rao,Sales ,"$78,500",55.0,not_a_date
+EMP1923,karthik rao, Finance ,62000,53.0,2022-01-15
+EMP1924,rahul verma,IT,62000,47.0,not_a_date
+EMP1925,rahul verma,IT,"$78,500",46.0,2023-07-01
+EMP1926,PRIYA SHARMA,,62000,23.0,2022-01-15
+EMP1927,Divya Nair ,sales,"$42,000",33.0,2020-11-20
+EMP1928, arun kumar , Finance ,"$55,000",30.0,2021-03-15
+EMP1929,karthik rao,sales,"$55,000",33.0,2020-11-20
+EMP1930,PRIYA SHARMA,hr,"$78,500",47.0,
+EMP1931, arun kumar ,hr,62000,30.0,2022-01-15
+EMP1932,PRIYA SHARMA,Sales ,"$42,000",31.0,2022-01-15
+EMP1933,rahul verma,Sales ,"$55,000",53.0,2021-03-15
+EMP1934,karthik rao,Sales ,"$55,000",55.0,2023-07-01
+EMP1935, arun kumar ,hr,49000,41.0,not_a_date
+EMP1936, arun kumar ,sales,49000,23.0,2020-11-20
+EMP1937, arun kumar ,sales,"$55,000",22.0,2020-11-20
+EMP1938, arun kumar ,Sales ,"$78,500",57.0,2020-11-20
+EMP1939, arun kumar , Finance ,"$250,000",45.0,2022-01-15
+EMP1940,PRIYA SHARMA,sales,"$250,000",48.0,2020-11-20
+EMP1941,karthik rao,hr,"$42,000",23.0,not_a_date
+EMP1942,rahul verma,IT,"$55,000",52.0,not_a_date
+EMP1943,rahul verma,IT,"$55,000",,
+EMP1944,rahul verma,IT,"$55,000",23.0,2022-01-15
+EMP1945,rahul verma, Finance ,"$78,500",50.0,not_a_date
+EMP1946,PRIYA SHARMA,Sales ,49000,36.0,2023-07-01
+EMP1947,Divya Nair ,hr,,33.0,2022-01-15
+EMP1948,karthik rao, Finance ,"$55,000",58.0,2022-01-15
+EMP1949, arun kumar ,hr,62000,49.0,not_a_date
+EMP1950,Divya Nair ,hr,"$78,500",41.0,2023-07-01
+EMP1951,rahul verma,Sales ,"$42,000",45.0,2021-03-15
+EMP1952,Divya Nair ,IT,"$55,000",42.0,not_a_date
+EMP1953,karthik rao,Sales ,62000,,2023-07-01
+EMP1954, arun kumar , Finance ,"$250,000",35.0,2022-01-15
+EMP1955, arun kumar , Finance ,"$42,000",58.0,2023-07-01
+EMP1956,karthik rao, Finance ,"$55,000",39.0,2022-01-15
+EMP1957,karthik rao,Sales ,"$55,000",45.0,not_a_date
+EMP1958,rahul verma,hr,62000,35.0,not_a_date
+EMP1959, arun kumar ,hr,"$78,500",55.0,2020-11-20
+EMP1960,Divya Nair ,sales,"$55,000",33.0,2020-11-20
+EMP1961,PRIYA SHARMA, Finance ,"$250,000",43.0,
+EMP1962,PRIYA SHARMA,hr,"$55,000",27.0,not_a_date
+EMP1963,karthik rao,sales,"$250,000",57.0,2021-03-15
+EMP1964,rahul verma,,"$42,000",57.0,not_a_date
+EMP1965,PRIYA SHARMA, Finance ,"$42,000",43.0,2023-07-01
+EMP1966, arun kumar ,IT,49000,35.0,not_a_date
+EMP1967,karthik rao, Finance ,49000,37.0,not_a_date
+EMP1968,Divya Nair ,Sales ,"$250,000",57.0,2022-01-15
+EMP1969,karthik rao,hr,"$78,500",46.0,2022-01-15
+EMP1970,Divya Nair ,hr,"$55,000",53.0,2022-01-15
+EMP1971,karthik rao,Sales ,"$55,000",54.0,not_a_date
+EMP1972,karthik rao,Sales ,49000,57.0,2021-03-15
+EMP1973,karthik rao,IT,"$250,000",41.0,2023-07-01
+EMP1974,Divya Nair ,hr,"$55,000",39.0,2023-07-01
+EMP1975,Divya Nair ,hr,"$55,000",59.0,2021-03-15
+EMP1976,karthik rao,IT,"$78,500",24.0,2021-03-15
+EMP1977,PRIYA SHARMA,sales,62000,44.0,2023-07-01
+EMP1978,rahul verma,IT,49000,53.0,2020-11-20
+EMP1979,rahul verma, Finance ,49000,37.0,2022-01-15
+EMP1980,rahul verma,hr,62000,26.0,2022-01-15
+EMP1981,Divya Nair ,Sales ,"$55,000",25.0,2023-07-01
+EMP1982,Divya Nair , Finance ,"$78,500",42.0,2021-03-15
+EMP1983,PRIYA SHARMA,hr,"$78,500",35.0,2020-11-20
+EMP1984,rahul verma,,49000,52.0,2023-07-01
+EMP1985,rahul verma, Finance ,"$78,500",35.0,2022-01-15
+EMP1986,karthik rao,hr,"$42,000",27.0,not_a_date
+EMP1987,Divya Nair ,sales,,33.0,2021-03-15
+EMP1988,rahul verma,sales,"$55,000",37.0,not_a_date
+EMP1989,PRIYA SHARMA,Sales ,"$42,000",38.0,2023-07-01
+EMP1990,PRIYA SHARMA,hr,62000,44.0,2022-01-15
+EMP1991,rahul verma,sales,"$250,000",35.0,2020-11-20
+EMP1992,Divya Nair ,IT,49000,28.0,not_a_date
+EMP1993,PRIYA SHARMA,hr,"$78,500",53.0,2020-11-20
+EMP1994,karthik rao,IT,"$250,000",36.0,2022-01-15
+EMP1995,PRIYA SHARMA,IT,"$78,500",38.0,not_a_date
+EMP1996, arun kumar ,sales,"$42,000",55.0,2020-11-20
+EMP1997, arun kumar ,,"$55,000",26.0,2020-11-20
+EMP1998,Divya Nair , Finance ,"$55,000",48.0,not_a_date
+EMP1999,rahul verma,sales,"$55,000",44.0,2022-01-15
+EMP2000,Divya Nair ,sales,"$78,500",35.0,2020-11-20
+EMP2001,Divya Nair ,hr,"$250,000",36.0,2023-07-01
+EMP2002,Divya Nair ,hr,"$55,000",54.0,not_a_date
+EMP2003,Divya Nair ,IT,"$250,000",52.0,2021-03-15
+EMP2004,karthik rao,hr,"$78,500",56.0,2021-03-15
+EMP2005,karthik rao,IT,"$42,000",38.0,2022-01-15
+EMP2006,PRIYA SHARMA,sales,"$250,000",49.0,2023-07-01
+EMP2007, arun kumar ,Sales ,"$42,000",40.0,2020-11-20
+EMP2008,Divya Nair , Finance ,"$78,500",44.0,2021-03-15
+EMP2009,PRIYA SHARMA,sales,"$78,500",53.0,2022-01-15
+EMP2010, arun kumar ,hr,49000,34.0,2023-07-01
+EMP2011,rahul verma, Finance ,"$78,500",41.0,2023-07-01
+EMP2012,karthik rao,Sales ,"$78,500",56.0,2022-01-15
+EMP2013, arun kumar ,Sales ,62000,,2022-01-15
+EMP2014,rahul verma,IT,"$55,000",30.0,
+EMP2015, arun kumar , Finance ,49000,50.0,2022-01-15
+EMP2016,karthik rao,IT,49000,27.0,2020-11-20
+EMP2017,karthik rao,sales,49000,46.0,2020-11-20
+EMP2018,PRIYA SHARMA, Finance ,62000,52.0,not_a_date
+EMP2019,Divya Nair ,sales,"$42,000",43.0,2023-07-01
+EMP2020, arun kumar ,IT,"$78,500",23.0,2023-07-01
+EMP2021, arun kumar , Finance ,"$55,000",26.0,2023-07-01
+EMP2022,rahul verma,IT,,48.0,not_a_date
+EMP2023,karthik rao, Finance ,"$42,000",46.0,2020-11-20
+EMP2024, arun kumar ,IT,"$78,500",29.0,2020-11-20
+EMP2025,karthik rao,Sales ,62000,22.0,2022-01-15
+EMP2026, arun kumar ,IT,"$78,500",41.0,not_a_date
+EMP2027,PRIYA SHARMA,Sales ,"$78,500",44.0,2022-01-15
+EMP2028,Divya Nair ,IT,62000,53.0,not_a_date
+EMP2029, arun kumar , Finance ,49000,32.0,2022-01-15
+EMP2030,karthik rao, Finance ,49000,45.0,2021-03-15
+EMP2031,PRIYA SHARMA, Finance ,"$55,000",32.0,2023-07-01
+EMP2032, arun kumar ,hr,"$55,000",50.0,2023-07-01
+EMP2033,rahul verma,sales,49000,47.0,2020-11-20
+EMP2034,Divya Nair , Finance ,"$42,000",37.0,2021-03-15
+EMP2035, arun kumar ,Sales ,"$250,000",,2023-07-01
+EMP2036,PRIYA SHARMA, Finance ,"$78,500",41.0,2020-11-20
+EMP2037,rahul verma,hr,"$250,000",24.0,2021-03-15
+EMP2038,PRIYA SHARMA,Sales ,"$78,500",22.0,2023-07-01
+EMP2039,PRIYA SHARMA,hr,49000,22.0,2022-01-15
+EMP2040,rahul verma,Sales ,"$55,000",38.0,not_a_date
+EMP2041,PRIYA SHARMA,IT,"$42,000",23.0,2021-03-15
+EMP2042,rahul verma,sales,"$55,000",50.0,2020-11-20
+EMP2043, arun kumar ,sales,"$250,000",41.0,2021-03-15
+EMP2044,rahul verma,hr,"$55,000",27.0,2020-11-20
+EMP2045,rahul verma,sales,49000,29.0,2021-03-15
+EMP2046,Divya Nair ,hr,"$42,000",50.0,2020-11-20
+EMP2047,rahul verma,hr,"$250,000",54.0,2023-07-01
+EMP2048,rahul verma,hr,"$42,000",24.0,2022-01-15
+EMP2049, arun kumar ,sales,"$78,500",56.0,2023-07-01
+EMP2050,Divya Nair ,hr,"$55,000",26.0,2022-01-15
+EMP2051,karthik rao,sales,"$42,000",48.0,2023-07-01
+EMP2052, arun kumar ,hr,62000,,2023-07-01
+EMP2053, arun kumar , Finance ,"$55,000",41.0,2021-03-15
+EMP2054,karthik rao,hr,"$78,500",41.0,not_a_date
+EMP2055,rahul verma,,"$42,000",30.0,2020-11-20
+EMP2056,PRIYA SHARMA,hr,"$250,000",25.0,2020-11-20
+EMP2057,Divya Nair ,IT,"$78,500",,2020-11-20
+EMP2058,PRIYA SHARMA,hr,62000,59.0,2022-01-15
+EMP2059,karthik rao,Sales ,"$42,000",48.0,2020-11-20
+EMP2060, arun kumar ,Sales ,49000,34.0,2020-11-20
+EMP2061, arun kumar ,sales,"$55,000",34.0,2021-03-15
+EMP2062,Divya Nair , Finance ,"$250,000",43.0,2023-07-01
+EMP2063, arun kumar ,hr,49000,49.0,2020-11-20
+EMP2064, arun kumar ,sales,"$42,000",43.0,not_a_date
+EMP2065,Divya Nair , Finance ,"$42,000",40.0,2020-11-20
+EMP2066,Divya Nair ,hr,"$78,500",29.0,2022-01-15
+EMP2067,karthik rao,IT,"$42,000",29.0,2022-01-15
+EMP2068, arun kumar ,hr,"$250,000",47.0,2022-01-15
+EMP2069, arun kumar ,Sales ,49000,47.0,2020-11-20
+EMP2070,karthik rao,Sales ,"$250,000",44.0,2021-03-15
+EMP2071,rahul verma,IT,62000,34.0,not_a_date
+EMP2072,rahul verma,sales,62000,49.0,2020-11-20
+EMP2073,rahul verma, Finance ,"$55,000",30.0,2021-03-15
+EMP2074,karthik rao,hr,,41.0,2021-03-15
+EMP2075, arun kumar ,Sales ,62000,40.0,2020-11-20
+EMP2076,karthik rao,sales,"$42,000",33.0,2020-11-20
+EMP2077,karthik rao,IT,"$250,000",36.0,2021-03-15
+EMP2078,rahul verma,Sales ,62000,52.0,2021-03-15
+EMP2079,PRIYA SHARMA,IT,"$55,000",35.0,2021-03-15
+EMP2080, arun kumar ,hr,62000,32.0,2020-11-20
+EMP2081,rahul verma, Finance ,"$42,000",47.0,2021-03-15
+EMP2082,PRIYA SHARMA,Sales ,62000,48.0,2022-01-15
+EMP2083,PRIYA SHARMA,Sales ,"$250,000",32.0,2020-11-20
+EMP2084,Divya Nair ,hr,49000,59.0,2022-01-15
+EMP2085, arun kumar ,sales,"$42,000",55.0,2023-07-01
+EMP2086,PRIYA SHARMA, Finance ,"$55,000",40.0,2020-11-20
+EMP2087,rahul verma,Sales ,"$250,000",27.0,2023-07-01
+EMP2088,Divya Nair , Finance ,62000,59.0,2021-03-15
+EMP2089, arun kumar ,Sales ,62000,49.0,2021-03-15
+EMP2090,karthik rao, Finance ,49000,22.0,not_a_date
+EMP2091,rahul verma,IT,"$55,000",56.0,2021-03-15
+EMP2092,PRIYA SHARMA,,"$55,000",,2023-07-01
+EMP2093,PRIYA SHARMA, Finance ,"$78,500",28.0,2021-03-15
+EMP2094,rahul verma,sales,"$55,000",32.0,2020-11-20
+EMP2095,PRIYA SHARMA,IT,49000,25.0,2021-03-15
+EMP2096,Divya Nair ,IT,"$78,500",46.0,not_a_date
+EMP2097, arun kumar ,sales,"$78,500",33.0,2021-03-15
+EMP2098,Divya Nair , Finance ,62000,47.0,2023-07-01
+EMP2099,PRIYA SHARMA,hr,62000,59.0,2023-07-01
+EMP2100,karthik rao,sales,"$55,000",33.0,2021-03-15
+EMP2101, arun kumar , Finance ,"$78,500",58.0,2023-07-01
+EMP2102, arun kumar ,sales,62000,45.0,2023-07-01
+EMP2103,rahul verma,sales,49000,37.0,not_a_date
+EMP2104,rahul verma,Sales ,62000,34.0,2020-11-20
+EMP2105,karthik rao, Finance ,"$42,000",46.0,not_a_date
+EMP2106, arun kumar ,hr,"$42,000",25.0,2022-01-15
+EMP2107,karthik rao,Sales ,62000,32.0,not_a_date
+EMP2108,rahul verma,sales,"$78,500",,2021-03-15
+EMP2109,rahul verma,sales,"$78,500",28.0,2020-11-20
+EMP2110, arun kumar ,sales,"$250,000",32.0,2021-03-15
+EMP2111,Divya Nair , Finance ,"$42,000",49.0,2022-01-15
+EMP2112,PRIYA SHARMA, Finance ,49000,44.0,2020-11-20
+EMP2113,rahul verma,Sales ,"$78,500",44.0,2023-07-01
+EMP2114,rahul verma,hr,"$55,000",49.0,
+EMP2115,Divya Nair ,Sales ,"$42,000",47.0,
+EMP2116,Divya Nair ,IT,49000,46.0,2022-01-15
+EMP2117,karthik rao,sales,49000,50.0,2023-07-01
+EMP2118,karthik rao,sales,"$78,500",40.0,not_a_date
+EMP2119,PRIYA SHARMA,sales,49000,54.0,2023-07-01
+EMP2120,PRIYA SHARMA,Sales ,"$78,500",57.0,not_a_date
+EMP2121, arun kumar ,Sales ,62000,35.0,
+EMP2122,karthik rao,sales,,35.0,2023-07-01
+EMP2123,rahul verma,Sales ,"$250,000",56.0,2023-07-01
+EMP2124,karthik rao, Finance ,62000,51.0,2023-07-01
+EMP2125,rahul verma, Finance ,"$42,000",49.0,2020-11-20
+EMP2126,Divya Nair ,Sales ,"$78,500",38.0,2022-01-15
+EMP2127,karthik rao,sales,,24.0,not_a_date
+EMP2128,Divya Nair ,Sales ,"$78,500",37.0,2023-07-01
+EMP2129,PRIYA SHARMA,Sales ,62000,51.0,2020-11-20
+EMP2130,PRIYA SHARMA,Sales ,"$55,000",50.0,2022-01-15
+EMP2131, arun kumar ,IT,"$55,000",36.0,not_a_date
+EMP2132,karthik rao, Finance ,"$42,000",46.0,2020-11-20
+EMP2133,Divya Nair ,hr,"$55,000",59.0,not_a_date
+EMP2134,rahul verma,hr,"$78,500",59.0,2023-07-01
+EMP2135,PRIYA SHARMA,IT,49000,44.0,2022-01-15
+EMP2136,PRIYA SHARMA,Sales ,"$78,500",46.0,2020-11-20
+EMP2137,rahul verma,IT,,28.0,2022-01-15
+EMP2138,Divya Nair ,IT,62000,43.0,2023-07-01
+EMP2139,Divya Nair ,sales,"$250,000",38.0,2022-01-15
+EMP2140,karthik rao, Finance ,49000,39.0,2022-01-15
+EMP2141,karthik rao,hr,"$55,000",31.0,2021-03-15
+EMP2142, arun kumar ,Sales ,"$78,500",31.0,2022-01-15
+EMP2143,PRIYA SHARMA,hr,62000,28.0,not_a_date
+EMP2144,karthik rao,hr,"$55,000",59.0,2020-11-20
+EMP2145,Divya Nair , Finance ,62000,48.0,2021-03-15
+EMP2146,rahul verma,hr,"$250,000",54.0,2020-11-20
+EMP2147,Divya Nair ,hr,"$78,500",22.0,2020-11-20
+EMP2148,PRIYA SHARMA,IT,"$42,000",55.0,2023-07-01
+EMP2149,Divya Nair , Finance ,"$78,500",25.0,2023-07-01
+EMP2150, arun kumar ,sales,"$250,000",38.0,2021-03-15
+EMP2151,PRIYA SHARMA,Sales ,"$78,500",25.0,2023-07-01
+EMP2152,rahul verma,hr,"$42,000",47.0,2023-07-01
+EMP2153, arun kumar ,,49000,25.0,2023-07-01
+EMP2154,PRIYA SHARMA,sales,62000,22.0,2020-11-20
+EMP2155,rahul verma,Sales ,"$42,000",28.0,2021-03-15
+EMP2156, arun kumar ,sales,"$55,000",51.0,2020-11-20
+EMP2157, arun kumar ,IT,"$250,000",30.0,not_a_date
+EMP2158,PRIYA SHARMA,hr,49000,56.0,2020-11-20
+EMP2159,karthik rao,sales,"$55,000",29.0,not_a_date
+EMP2160, arun kumar ,Sales ,"$55,000",45.0,2022-01-15
+EMP2161, arun kumar ,hr,"$250,000",40.0,2022-01-15
+EMP2162,rahul verma,IT,49000,57.0,not_a_date
+EMP2163,Divya Nair ,hr,"$55,000",48.0,not_a_date
+EMP2164,PRIYA SHARMA,sales,"$55,000",,2020-11-20
+EMP2165,PRIYA SHARMA,IT,49000,35.0,not_a_date
+EMP2166,karthik rao,Sales ,"$78,500",39.0,2021-03-15
+EMP2167,karthik rao,,"$55,000",49.0,2022-01-15
+EMP2168,PRIYA SHARMA,IT,62000,50.0,2022-01-15
+EMP2169,karthik rao, Finance ,49000,37.0,not_a_date
+EMP2170,rahul verma,IT,"$55,000",56.0,2023-07-01
+EMP2171,PRIYA SHARMA,IT,"$250,000",52.0,2023-07-01
+EMP2172,karthik rao,,"$42,000",25.0,not_a_date
+EMP2173,PRIYA SHARMA,Sales ,62000,58.0,2021-03-15
+EMP2174,Divya Nair ,hr,"$42,000",38.0,2023-07-01
+EMP2175, arun kumar ,hr,"$42,000",47.0,not_a_date
+EMP2176,PRIYA SHARMA,sales,"$55,000",25.0,2021-03-15
+EMP2177, arun kumar ,hr,62000,51.0,2021-03-15
+EMP2178,karthik rao, Finance ,62000,51.0,2020-11-20
+EMP2179, arun kumar , Finance ,"$78,500",43.0,2021-03-15
+EMP2180,PRIYA SHARMA,sales,"$42,000",32.0,2023-07-01
+EMP2181,Divya Nair ,Sales ,62000,23.0,2023-07-01
+EMP2182,karthik rao,Sales ,"$78,500",33.0,not_a_date
+EMP2183,PRIYA SHARMA,hr,49000,51.0,not_a_date
+EMP2184,karthik rao,hr,"$78,500",57.0,2021-03-15
+EMP2185,rahul verma,,"$250,000",39.0,2022-01-15
+EMP2186, arun kumar ,Sales ,"$55,000",47.0,2020-11-20
+EMP2187,rahul verma,IT,49000,28.0,2022-01-15
+EMP2188,PRIYA SHARMA, Finance ,49000,22.0,2021-03-15
+EMP2189,Divya Nair ,IT,"$250,000",47.0,2021-03-15
+EMP2190,karthik rao,IT,"$78,500",44.0,2022-01-15
+EMP2191, arun kumar ,Sales ,"$55,000",47.0,2020-11-20
+EMP2192,karthik rao,IT,"$78,500",27.0,2022-01-15
+EMP2193,PRIYA SHARMA,sales,62000,27.0,not_a_date
+EMP2194,karthik rao,,"$78,500",29.0,2023-07-01
+EMP2195, arun kumar ,sales,49000,,not_a_date
+EMP2196,PRIYA SHARMA, Finance ,"$55,000",43.0,
+EMP2197,karthik rao,,"$78,500",40.0,2021-03-15
+EMP2198,Divya Nair ,IT,"$55,000",58.0,2020-11-20
+EMP2199,PRIYA SHARMA, Finance ,"$55,000",39.0,2022-01-15
+EMP2200,PRIYA SHARMA,hr,62000,52.0,2020-11-20
+EMP2201,Divya Nair ,IT,62000,58.0,2022-01-15
+EMP2202,rahul verma,sales,49000,51.0,not_a_date
+EMP2203, arun kumar ,hr,"$250,000",54.0,not_a_date
+EMP2204,rahul verma,IT,"$55,000",31.0,2022-01-15
+EMP2205,karthik rao,sales,"$250,000",58.0,2020-11-20
+EMP2206,Divya Nair , Finance ,49000,33.0,2022-01-15
+EMP2207,rahul verma, Finance ,"$55,000",51.0,2021-03-15
+EMP2208,PRIYA SHARMA, Finance ,"$55,000",48.0,not_a_date
+EMP2209,karthik rao, Finance ,,30.0,2021-03-15
+EMP2210,karthik rao,Sales ,"$250,000",42.0,not_a_date
+EMP2211,rahul verma,hr,"$78,500",,not_a_date
+EMP2212,rahul verma,hr,62000,50.0,2023-07-01
+EMP2213,Divya Nair ,Sales ,"$78,500",54.0,2021-03-15
+EMP2214, arun kumar ,IT,"$250,000",36.0,2021-03-15
+EMP2215,rahul verma,IT,62000,23.0,
+EMP2216,rahul verma, Finance ,"$78,500",39.0,2020-11-20
+EMP2217,PRIYA SHARMA,sales,"$42,000",24.0,2021-03-15
+EMP2218,karthik rao,IT,,28.0,2022-01-15
+EMP2219, arun kumar ,sales,"$55,000",39.0,2023-07-01
+EMP2220,PRIYA SHARMA,hr,"$78,500",59.0,2021-03-15
+EMP2221,Divya Nair ,sales,62000,,2020-11-20
+EMP2222,Divya Nair ,hr,"$42,000",54.0,2021-03-15
+EMP2223,rahul verma,Sales ,62000,52.0,not_a_date
+EMP2224,rahul verma,Sales ,62000,32.0,2022-01-15
+EMP2225,Divya Nair , Finance ,"$42,000",25.0,2023-07-01
+EMP2226,rahul verma,IT,"$78,500",39.0,not_a_date
+EMP2227, arun kumar , Finance ,49000,25.0,2020-11-20
+EMP2228,rahul verma,hr,"$78,500",55.0,not_a_date
+EMP2229,karthik rao, Finance ,"$250,000",50.0,not_a_date
+EMP2230,rahul verma,sales,"$42,000",45.0,2020-11-20
+EMP2231,PRIYA SHARMA,hr,"$78,500",43.0,not_a_date
+EMP2232, arun kumar ,Sales ,62000,23.0,2023-07-01
+EMP2233,PRIYA SHARMA,IT,"$42,000",27.0,2021-03-15
+EMP2234,PRIYA SHARMA,hr,"$55,000",46.0,not_a_date
+EMP2235,karthik rao,hr,"$78,500",42.0,2023-07-01
+EMP2236, arun kumar ,sales,"$42,000",37.0,2021-03-15
+EMP2237, arun kumar ,IT,"$78,500",52.0,2021-03-15
+EMP2238, arun kumar ,Sales ,,35.0,not_a_date
+EMP2239, arun kumar ,hr,,49.0,2023-07-01
+EMP2240, arun kumar ,hr,"$55,000",53.0,not_a_date
+EMP2241,karthik rao,sales,"$55,000",49.0,2020-11-20
+EMP2242,rahul verma, Finance ,"$250,000",30.0,2021-03-15
+EMP2243,PRIYA SHARMA,Sales ,"$42,000",43.0,not_a_date
+EMP2244, arun kumar ,IT,"$78,500",53.0,2021-03-15
+EMP2245,rahul verma,hr,"$55,000",26.0,2023-07-01
+EMP2246,rahul verma,hr,"$55,000",44.0,2022-01-15
+EMP2247,PRIYA SHARMA,Sales ,49000,26.0,not_a_date
+EMP2248,karthik rao, Finance ,49000,53.0,not_a_date
+EMP2249,Divya Nair ,hr,"$55,000",31.0,2021-03-15
+EMP2250,Divya Nair ,Sales ,"$42,000",36.0,2023-07-01
+EMP2251,rahul verma,sales,"$250,000",28.0,2020-11-20
+EMP2252,PRIYA SHARMA, Finance ,,50.0,2023-07-01
+EMP2253,Divya Nair ,IT,62000,24.0,not_a_date
+EMP2254,rahul verma,hr,"$78,500",40.0,2020-11-20
+EMP2255,karthik rao,Sales ,,31.0,2023-07-01
+EMP2256,Divya Nair ,sales,62000,49.0,2022-01-15
+EMP2257,rahul verma,IT,"$250,000",50.0,2021-03-15
+EMP2258,rahul verma,Sales ,62000,36.0,2023-07-01
+EMP2259, arun kumar ,Sales ,"$78,500",56.0,2023-07-01
+EMP2260,karthik rao,IT,"$78,500",27.0,2022-01-15
+EMP2261, arun kumar ,sales,49000,33.0,not_a_date
+EMP2262,PRIYA SHARMA,sales,"$42,000",59.0,2021-03-15
+EMP2263, arun kumar , Finance ,62000,34.0,2023-07-01
+EMP2264, arun kumar ,hr,49000,50.0,2020-11-20
+EMP2265,Divya Nair ,IT,62000,40.0,2023-07-01
+EMP2266,rahul verma,,49000,24.0,2021-03-15
+EMP2267,karthik rao,IT,"$78,500",29.0,2023-07-01
+EMP2268, arun kumar ,sales,"$250,000",29.0,2022-01-15
+EMP2269,karthik rao,hr,49000,41.0,2023-07-01
+EMP2270, arun kumar , Finance ,62000,25.0,2023-07-01
+EMP2271,PRIYA SHARMA,Sales ,62000,42.0,2020-11-20
+EMP2272, arun kumar ,Sales ,"$42,000",24.0,2022-01-15
+EMP2273,Divya Nair ,IT,"$78,500",29.0,2022-01-15
+EMP2274,rahul verma,hr,62000,44.0,2023-07-01
+EMP2275,PRIYA SHARMA,sales,"$55,000",37.0,2020-11-20
+EMP2276, arun kumar ,hr,"$250,000",34.0,2023-07-01
+EMP2277,karthik rao,hr,49000,24.0,2023-07-01
+EMP2278,PRIYA SHARMA,sales,"$42,000",30.0,2021-03-15
+EMP2279,PRIYA SHARMA,IT,"$250,000",35.0,2021-03-15
+EMP2280, arun kumar ,hr,"$78,500",34.0,2020-11-20
+EMP2281,PRIYA SHARMA,Sales ,"$42,000",28.0,not_a_date
+EMP2282,karthik rao,sales,49000,36.0,2021-03-15
+EMP2283,PRIYA SHARMA, Finance ,49000,28.0,not_a_date
+EMP2284,karthik rao,IT,"$55,000",59.0,2022-01-15
+EMP2285, arun kumar ,sales,"$78,500",55.0,2021-03-15
+EMP2286,rahul verma, Finance ,"$42,000",43.0,2021-03-15
+EMP2287,PRIYA SHARMA, Finance ,"$42,000",45.0,2020-11-20
+EMP2288,rahul verma,hr,62000,58.0,not_a_date
+EMP2289,karthik rao,hr,"$55,000",22.0,2021-03-15
+EMP2290,PRIYA SHARMA,hr,"$55,000",31.0,2021-03-15
+EMP2291,Divya Nair ,sales,"$42,000",37.0,2020-11-20
+EMP2292,rahul verma,sales,"$42,000",29.0,2020-11-20
+EMP2293,PRIYA SHARMA,IT,"$250,000",,not_a_date
+EMP2294,rahul verma,hr,"$250,000",33.0,2022-01-15
+EMP2295,PRIYA SHARMA, Finance ,"$250,000",46.0,2022-01-15
+EMP2296, arun kumar ,Sales ,"$55,000",38.0,2023-07-01
+EMP2297,rahul verma,IT,62000,47.0,2021-03-15
+EMP2298,Divya Nair ,sales,49000,35.0,not_a_date
+EMP2299,Divya Nair ,IT,"$250,000",57.0,
+EMP2300,karthik rao,IT,62000,44.0,not_a_date
+EMP2301,PRIYA SHARMA,IT,"$78,500",,not_a_date
+EMP2302,rahul verma,IT,"$250,000",26.0,not_a_date
+EMP2303,karthik rao,Sales ,49000,46.0,2021-03-15
+EMP2304,rahul verma,hr,"$78,500",39.0,2020-11-20
+EMP2305,PRIYA SHARMA,,"$78,500",34.0,2021-03-15
+EMP2306,Divya Nair ,IT,49000,35.0,not_a_date
+EMP2307, arun kumar ,IT,"$250,000",49.0,2023-07-01
+EMP2308,Divya Nair ,IT,"$55,000",39.0,2022-01-15
+EMP2309,karthik rao,hr,49000,49.0,not_a_date
+EMP2310, arun kumar ,sales,49000,48.0,2023-07-01
+EMP2311,karthik rao,sales,49000,53.0,2020-11-20
+EMP2312,PRIYA SHARMA,Sales ,"$78,500",30.0,not_a_date
+EMP2313, arun kumar ,sales,62000,53.0,2023-07-01
+EMP2314,karthik rao,IT,"$55,000",41.0,not_a_date
+EMP2315,PRIYA SHARMA,IT,"$250,000",49.0,2021-03-15
+EMP2316,Divya Nair ,IT,"$250,000",54.0,2023-07-01
+EMP2317,PRIYA SHARMA,Sales ,62000,25.0,2021-03-15
+EMP2318,rahul verma,IT,49000,55.0,2021-03-15
+EMP2319,PRIYA SHARMA,sales,"$55,000",24.0,2023-07-01
+EMP2320,PRIYA SHARMA,hr,"$250,000",47.0,2022-01-15
+EMP2321,rahul verma,hr,"$42,000",29.0,2023-07-01
+EMP2322,karthik rao, Finance ,"$250,000",27.0,2022-01-15
+EMP2323,karthik rao,sales,49000,,not_a_date
+EMP2324,PRIYA SHARMA,IT,"$42,000",45.0,not_a_date
+EMP2325,rahul verma,hr,62000,51.0,2023-07-01
+EMP2326,rahul verma,sales,"$55,000",34.0,not_a_date
+EMP2327,Divya Nair ,hr,62000,26.0,2020-11-20
+EMP2328,karthik rao,IT,62000,46.0,2021-03-15
+EMP2329, arun kumar ,hr,"$55,000",41.0,2021-03-15
+EMP2330,karthik rao, Finance ,"$55,000",39.0,2022-01-15
+EMP2331,karthik rao, Finance ,"$250,000",39.0,not_a_date
+EMP2332,Divya Nair ,hr,"$250,000",23.0,2022-01-15
+EMP2333, arun kumar ,sales,"$55,000",31.0,2021-03-15
+EMP2334,Divya Nair ,sales,"$42,000",33.0,2021-03-15
+EMP2335, arun kumar ,sales,"$78,500",34.0,not_a_date
+EMP2336,PRIYA SHARMA,hr,"$250,000",32.0,2020-11-20
+EMP2337, arun kumar ,sales,"$78,500",40.0,2020-11-20
+EMP2338,Divya Nair ,IT,"$42,000",56.0,not_a_date
+EMP2339,karthik rao, Finance ,"$55,000",47.0,not_a_date
+EMP2340, arun kumar ,IT,"$42,000",35.0,2022-01-15
+EMP2341, arun kumar ,sales,"$250,000",45.0,not_a_date
+EMP2342,rahul verma,IT,62000,22.0,2020-11-20
+EMP2343,karthik rao,sales,"$55,000",43.0,not_a_date
+EMP2344,PRIYA SHARMA,hr,49000,44.0,2022-01-15
+EMP2345,Divya Nair ,IT,"$78,500",40.0,2022-01-15
+EMP2346,PRIYA SHARMA,hr,,39.0,2022-01-15
+EMP2347,karthik rao,hr,"$55,000",33.0,2022-01-15
+EMP2348, arun kumar ,Sales ,"$42,000",49.0,2023-07-01
+EMP2349, arun kumar ,sales,"$55,000",49.0,not_a_date
+EMP2350,karthik rao, Finance ,"$250,000",54.0,2021-03-15
+EMP2351, arun kumar ,sales,"$250,000",40.0,not_a_date
+EMP2352, arun kumar , Finance ,"$250,000",,2023-07-01
+EMP2353, arun kumar ,sales,"$42,000",58.0,2022-01-15
+EMP2354,Divya Nair ,hr,49000,47.0,2023-07-01
+EMP2355,Divya Nair ,IT,"$250,000",56.0,2020-11-20
+EMP2356,rahul verma,IT,"$55,000",55.0,2020-11-20
+EMP2357,PRIYA SHARMA,Sales ,"$250,000",56.0,
+EMP2358,karthik rao, Finance ,62000,37.0,not_a_date
+EMP2359,karthik rao, Finance ,"$250,000",59.0,2021-03-15
+EMP2360,karthik rao, Finance ,"$42,000",34.0,2021-03-15
+EMP2361,rahul verma,hr,49000,44.0,2020-11-20
+EMP2362,Divya Nair , Finance ,62000,43.0,2022-01-15
+EMP2363,rahul verma,IT,"$42,000",37.0,2023-07-01
+EMP2364,karthik rao,hr,"$42,000",49.0,2021-03-15
+EMP2365,PRIYA SHARMA,sales,"$42,000",56.0,2021-03-15
+EMP2366, arun kumar , Finance ,"$55,000",29.0,2022-01-15
+EMP2367,Divya Nair , Finance ,"$42,000",43.0,2022-01-15
+EMP2368,Divya Nair ,sales,"$55,000",42.0,not_a_date
+EMP2369,rahul verma, Finance ,"$42,000",47.0,2023-07-01
+EMP2370,Divya Nair ,,"$78,500",42.0,2022-01-15
+EMP2371,karthik rao,hr,62000,46.0,2021-03-15
+EMP2372,karthik rao,IT,"$78,500",22.0,2021-03-15
+EMP2373,rahul verma,sales,"$42,000",27.0,2020-11-20
+EMP2374,karthik rao,Sales ,62000,44.0,2022-01-15
+EMP2375,PRIYA SHARMA,sales,62000,44.0,not_a_date
+EMP2376,rahul verma, Finance ,49000,44.0,2023-07-01
+EMP2377,PRIYA SHARMA,hr,,53.0,not_a_date
+EMP2378, arun kumar ,hr,49000,51.0,2021-03-15
+EMP2379,PRIYA SHARMA,sales,62000,34.0,not_a_date
+EMP2380, arun kumar ,IT,"$55,000",39.0,2021-03-15
+EMP2381, arun kumar ,Sales ,62000,44.0,2021-03-15
+EMP2382,PRIYA SHARMA,hr,49000,36.0,2021-03-15
+EMP2383,rahul verma, Finance ,"$78,500",54.0,2021-03-15
+EMP2384,karthik rao, Finance ,"$42,000",42.0,2021-03-15
+EMP2385,karthik rao,IT,"$42,000",44.0,2020-11-20
+EMP2386, arun kumar ,hr,"$78,500",48.0,not_a_date
+EMP2387, arun kumar ,sales,"$42,000",39.0,2020-11-20
+EMP2388,rahul verma, Finance ,"$42,000",45.0,2020-11-20
+EMP2389,Divya Nair ,IT,49000,28.0,2022-01-15
+EMP2390,PRIYA SHARMA,hr,"$78,500",41.0,2022-01-15
+EMP2391, arun kumar ,hr,"$250,000",48.0,2022-01-15
+EMP2392,karthik rao,hr,,27.0,2023-07-01
+EMP2393,rahul verma,hr,"$55,000",48.0,2022-01-15
+EMP2394,PRIYA SHARMA,hr,"$42,000",30.0,not_a_date
+EMP2395,rahul verma, Finance ,"$55,000",52.0,
+EMP2396,PRIYA SHARMA,IT,"$78,500",42.0,not_a_date
+EMP2397,PRIYA SHARMA,,"$78,500",47.0,2022-01-15
+EMP2398, arun kumar ,Sales ,62000,34.0,2023-07-01
+EMP2399,rahul verma,Sales ,62000,44.0,2023-07-01
+EMP2400,rahul verma,IT,"$55,000",41.0,2020-11-20
+EMP2401,karthik rao,sales,"$250,000",58.0,not_a_date
+EMP2402,karthik rao,sales,62000,49.0,2021-03-15
+EMP2403, arun kumar ,sales,62000,38.0,not_a_date
+EMP2404, arun kumar ,Sales ,"$78,500",49.0,2022-01-15
+EMP2405,Divya Nair ,sales,"$250,000",23.0,2021-03-15
+EMP2406,karthik rao, Finance ,"$42,000",46.0,2023-07-01
+EMP2407,PRIYA SHARMA,hr,"$55,000",27.0,2020-11-20
+EMP2408,rahul verma,Sales ,62000,32.0,2020-11-20
+EMP2409, arun kumar ,IT,"$250,000",59.0,2023-07-01
+EMP2410,rahul verma,IT,"$250,000",27.0,2022-01-15
+EMP2411,rahul verma,hr,"$55,000",32.0,
+EMP2412,Divya Nair ,,"$250,000",35.0,2022-01-15
+EMP2413,karthik rao,sales,"$250,000",23.0,2021-03-15
+EMP2414, arun kumar ,sales,"$250,000",24.0,2023-07-01
+EMP2415,rahul verma, Finance ,62000,56.0,2022-01-15
+EMP2416, arun kumar , Finance ,,54.0,2021-03-15
+EMP2417,PRIYA SHARMA,,"$250,000",45.0,2023-07-01
+EMP2418,Divya Nair ,IT,"$250,000",40.0,2020-11-20
+EMP2419,PRIYA SHARMA,IT,62000,39.0,2023-07-01
+EMP2420, arun kumar , Finance ,"$55,000",45.0,not_a_date
+EMP2421, arun kumar ,hr,"$78,500",56.0,2023-07-01
+EMP2422,karthik rao,sales,62000,22.0,not_a_date
+EMP2423,rahul verma, Finance ,"$55,000",57.0,2021-03-15
+EMP2424,rahul verma, Finance ,"$250,000",46.0,2023-07-01
+EMP2425,PRIYA SHARMA,sales,"$55,000",55.0,2021-03-15
+EMP2426,Divya Nair ,sales,"$55,000",46.0,2021-03-15
+EMP2427,rahul verma,IT,"$42,000",37.0,2022-01-15
+EMP2428,karthik rao,hr,"$55,000",55.0,2021-03-15
+EMP2429,PRIYA SHARMA,hr,"$78,500",50.0,2021-03-15
+EMP2430,PRIYA SHARMA,sales,"$55,000",40.0,2023-07-01
+EMP2431,karthik rao,Sales ,"$78,500",44.0,2023-07-01
+EMP2432,Divya Nair , Finance ,"$250,000",40.0,2020-11-20
+EMP2433,karthik rao, Finance ,"$78,500",46.0,2022-01-15
+EMP2434,Divya Nair ,sales,"$250,000",37.0,2021-03-15
+EMP2435,karthik rao,Sales ,"$250,000",30.0,2022-01-15
+EMP2436,karthik rao,IT,"$78,500",22.0,not_a_date
+EMP2437, arun kumar ,sales,62000,40.0,2021-03-15
+EMP2438,PRIYA SHARMA,sales,49000,54.0,2022-01-15
+EMP2439,karthik rao, Finance ,"$55,000",55.0,2020-11-20
+EMP2440,karthik rao,sales,"$42,000",37.0,2020-11-20
+EMP2441,rahul verma,sales,49000,39.0,2021-03-15
+EMP2442,PRIYA SHARMA,sales,"$55,000",55.0,not_a_date
+EMP2443,rahul verma, Finance ,"$55,000",46.0,2020-11-20
+EMP2444,PRIYA SHARMA,IT,"$250,000",27.0,2020-11-20
+EMP2445,rahul verma,IT,"$55,000",42.0,not_a_date
+EMP2446,karthik rao,sales,"$42,000",27.0,2022-01-15
+EMP2447,karthik rao, Finance ,"$55,000",53.0,2020-11-20
+EMP2448, arun kumar ,IT,"$78,500",52.0,
+EMP2449,rahul verma,IT,49000,31.0,2020-11-20
+EMP2450,Divya Nair ,IT,"$78,500",51.0,2022-01-15
+EMP2451, arun kumar , Finance ,"$42,000",39.0,2022-01-15
+EMP2452,rahul verma,,"$55,000",45.0,2021-03-15
+EMP2453,rahul verma,sales,"$42,000",30.0,2023-07-01
+EMP2454, arun kumar ,hr,"$250,000",52.0,2022-01-15
+EMP2455,karthik rao,IT,"$78,500",36.0,
+EMP2456,rahul verma,,"$78,500",25.0,2023-07-01
+EMP2457,karthik rao, Finance ,62000,30.0,2023-07-01
+EMP2458, arun kumar , Finance ,"$55,000",30.0,not_a_date
+EMP2459,karthik rao, Finance ,"$250,000",47.0,2020-11-20
+EMP2460,PRIYA SHARMA,hr,"$78,500",25.0,not_a_date
+EMP2461,Divya Nair , Finance ,"$78,500",38.0,not_a_date
+EMP2462,rahul verma,sales,"$250,000",37.0,2020-11-20
+EMP2463,Divya Nair , Finance ,"$42,000",36.0,2020-11-20
+EMP2464,karthik rao,Sales ,"$42,000",56.0,2020-11-20
+EMP2465,rahul verma,hr,"$55,000",26.0,2020-11-20
+EMP2466,karthik rao,Sales ,62000,26.0,2020-11-20
+EMP2467,PRIYA SHARMA, Finance ,"$78,500",41.0,not_a_date
+EMP2468, arun kumar ,sales,,36.0,2021-03-15
+EMP2469,rahul verma,IT,"$42,000",39.0,2021-03-15
+EMP2041,PRIYA SHARMA,IT,"$42,000",23.0,2021-03-15
+EMP1184,PRIYA SHARMA,hr,62000,46.0,not_a_date
+EMP2222,Divya Nair ,hr,"$42,000",54.0,2021-03-15
+EMP1067,PRIYA SHARMA, Finance ,"$250,000",37.0,2023-07-01
+EMP1220,PRIYA SHARMA,sales,"$55,000",49.0,2021-03-15
+EMP1494,karthik rao,hr,"$250,000",,2020-11-20
+EMP1430,PRIYA SHARMA, Finance ,"$55,000",31.0,2022-01-15
+EMP1240,rahul verma,Sales ,"$55,000",41.0,2021-03-15
+EMP1218, arun kumar , Finance ,49000,59.0,2020-11-20
+EMP1049,Divya Nair , Finance ,62000,24.0,2023-07-01
